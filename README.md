@@ -34,35 +34,31 @@ The directory hierarchy is:
 - Thai League 5 Amateur
 - Thai FA Cup
 - Thai League Cup
-- Thai Champion Cup
 
-### Youth League (FAT & SAT)
+### Youth League
 
-- Thai Youth League 1 (U18, U16, U14)
-- Thai Youth League 2 (U18, U16, U14)
-- Thai Youth League 3 (U18, U16, U14)
-- Thai Youth FA Cup (U17) - Coke Cup
-- Thai Youth League Cup (U18) - 7HD Champion Cup
-- Thai Youth Champion Cup (U18) - Jaturamitr Samakkhi
+- Thai Youth League (FAT & SAT): U21 PEA Youngster League, U18 Prime Minister's Cup, U16 Prime Minister's Cup, U14 Prime Minister's Cup
+- Thai School League (DPE) Type A: U18/U16/U14 Daily News Cup
+- Thai School League (DPE) Type B: U18/U16/U14 DPE Wow Cup
+- Thai School League (DPE) General: U18/U16/U14
 
-U18/U16/U14 are season-level age dimensions within each Thai Youth League parent competition, matching the School League pattern.
+The sidebar uses the official competition labels while keeping the existing competition records and season-level data unchanged.
 
-### School League (DPE)
+### Youth Cup
 
-- Thai School League — Type A (U18, U16, U14)
-- Thai School League — Type B (U18, U16, U14)
-- Thai School League — General (U18, U16, U14, U12)
-- Thai College Cup (U19)
-- Thai University Cup (U23)
-- Thai School Super Cup (U23) - Thammasat–Chulalongkorn tradition
+- Coke Cup (U17)
+- 7HD Champion Cup (U18)
 
-Type A, Type B, and General are separate competition identities. U18/U16/U14, plus U12 for General, are season-level age dimensions within each school competition.
+### College Cup
+
+- R-Cheewa Games (U19)
+- U-Champion Cup (23)
 
 ### Cup coverage (current snapshot)
 
 - Thai FA Cup 2025/26: 7 rounds, 94 ties; champion Buriram United, runner-up PT Prachuap.
 - Thai League Cup 2025/26: 8 rounds, 79 ties; champion Port FC, runner-up BG Pathum United.
-- Thai College Cup 2026: 8 teams and 7 knockout ties across quarter-finals, semi-finals, and final; champion Thawee SC.
+- National Vocational Games (U19) 2026: 8 teams and 7 knockout ties across quarter-finals, semi-finals, and final; champion Thawee SC.
 - Thai Youth FA Cup (Coke Cup U17) 2026: quarter-finals through final; champion Assumption United.
 - Thai Youth League Cup (7HD Champion Cup U18) 2026: quarter-final draw recorded; matches start 30 November 2026.
 - Thai Youth Champion Cup (Jaturamitr Samakkhi) 2025: full matchdays, third-place match, and final; champion Debsirin School.

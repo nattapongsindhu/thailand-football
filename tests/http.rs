@@ -224,7 +224,7 @@ async fn sidebar_contains_requested_navigation() {
         "Thai Youth League",
         "FAT",
         "SAT",
-        "U21 PEA Youngster Cup",
+        "U21 PEA Youngster League",
         "U18 Prime Minister",
         "U16 Prime Minister",
         "U14 Prime Minister",

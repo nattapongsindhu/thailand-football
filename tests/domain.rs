@@ -802,7 +802,7 @@ fn youth_league_parents_own_three_age_groups() {
             .map(|child| child.label.as_str())
             .collect::<Vec<_>>(),
         [
-            "U21 PEA Youngster Cup",
+            "U21 PEA Youngster League",
             "U18 Prime Minister's Cup",
             "U16 Prime Minister's Cup",
             "U14 Prime Minister's Cup",

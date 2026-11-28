@@ -645,7 +645,7 @@ const nav = [
       {
         type: "group", label: "Thai Youth League (FAT & SAT)", subtitle: "(ลีกเยาวชน สมาคมฟุตบอลฯ)",
         children: [
-          { type: "label", label: "U21 PEA Youngster Cup" },
+          { type: "label", label: "U21 PEA Youngster League" },
           { type: "season", id: "thai-youth-league-u18", season: "2026-u18", label: "U18 Prime Minister's Cup" },
           { type: "season", id: "thai-youth-league-u16", season: "2026-u16", label: "U16 Prime Minister's Cup" },
           { type: "season", id: "thai-youth-league-u14", season: "2026-u14", label: "U14 Prime Minister's Cup" },

@@ -12,7 +12,7 @@ fn data() -> AppData {
 #[test]
 fn seed_contains_expected_active_competitions() {
     let data = data();
-    assert_eq!(data.active_competitions().count(), 20);
+    assert_eq!(data.active_competitions().count(), 26);
     assert_eq!(
         data.search_index.len(),
         data.team_registry.participations.len()

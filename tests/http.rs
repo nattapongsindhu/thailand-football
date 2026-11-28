@@ -230,11 +230,17 @@ async fn sidebar_contains_requested_navigation() {
         "U14 Prime Minister",
         "Thai School League (DPE)",
         "Youth Cup",
+        "Singha Junior Cup (U13)",
+        "Chang Junior Cup (U13)",
+        "BCFC Youth Cup (U18)",
         "Coke Cup (U17)",
         "7HD Champion Cup (U18)",
+        "BGPU Youth Cup (U19)",
         "College Cup",
         "R-Cheewa Games (U19)",
         "U-Champion Cup (23)",
+        "National Youth Games (U18)",
+        "Thailand Student Games (U18)",
         "ฟุตบอลยูลีก",
     ] {
         assert!(body.contains(label), "missing sidebar label: {label}");

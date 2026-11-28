@@ -188,6 +188,54 @@
       "retrieved_at": "2026-11-26",
       "kind": "secondary",
       "note": "Final result: Thammasat University 2-1 Chulalongkorn University, 15 February 2025."
+    },
+    {
+      "id": "owner-nyg-2026",
+      "title": "Owner-supplied data: 41st Thailand National Youth Games (Surat Thani, BE 2569) men’s football",
+      "url": null,
+      "retrieved_at": "2026-11-28",
+      "kind": "owner-reference",
+      "note": "Decoded from pasted-text.txt supplied by the owner; medal and knockout results, plus sample group results. Not independently verified."
+    },
+    {
+      "id": "owner-tsg-2026",
+      "title": "Owner-supplied data: 45th Thailand Student Games \"Khon Buriram Games\" (BE 2569) men’s football",
+      "url": null,
+      "retrieved_at": "2026-11-28",
+      "kind": "owner-reference",
+      "note": "Supplied by the owner from pasted text; final, one quarter-final, and sample group results. Not independently verified."
+    },
+    {
+      "id": "singha-junior-2025",
+      "title": "Singha Junior Cup 2025 (26th edition)",
+      "url": "https://thaitv5hd.com/content/57071/",
+      "retrieved_at": "2026-11-28",
+      "kind": "secondary",
+      "note": "Latest searchable completed edition found; U13 seven-a-side national final, 18 October 2025."
+    },
+    {
+      "id": "chang-junior-2026",
+      "title": "Chang Junior Cup 2026 final",
+      "url": "https://thaitv5hd.com/content/67761/",
+      "retrieved_at": "2026-11-28",
+      "kind": "secondary",
+      "note": "U13 national final: Chonburi beat Buriram United Academy 1-1, 6-5 on penalties, 14 June 2026."
+    },
+    {
+      "id": "bgpu-youth-2025",
+      "title": "ASSETWISE x BGPU Youth Cup 2025",
+      "url": "https://www.ballthai.com/%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%84%E0%B8%A3%E0%B8%9A%E0%B9%81%E0%B8%A5%E0%B9%89%E0%B8%A7-16-%E0%B8%97%E0%B8%B5%E0%B8%A1%E0%B8%A5%E0%B8%B8%E0%B8%A2%E0%B8%A8%E0%B8%B6%E0%B8%81-assetwise-x-bgpu-youth-cup-2025-u18/",
+      "retrieved_at": "2026-11-28",
+      "kind": "secondary",
+      "note": "Latest searchable public edition found; source reports U18 in 2025. Display label follows the owner's requested U19 name."
+    },
+    {
+      "id": "bcfc-youth-cup-2025",
+      "title": "Bangkok City Thailand Youth Cup 2024 U18 final",
+      "url": "https://www.siamsport.co.th/football-thailand/th-other/57005/",
+      "retrieved_at": "2026-11-28",
+      "kind": "secondary",
+      "note": "Latest completed U18 result found: Rajdamnern Commercial College beat Sriracha Stronger 4-3 on penalties after 1-1."
     }
   ],
   "nav": [
@@ -341,6 +389,18 @@
       "items": [
         {
           "type": "competition",
+          "id": "singha-junior-cup-u13",
+          "label": "Singha Junior Cup (U13)",
+          "subtitle": "(สิงห์ จูเนียร์ คัพ)"
+        },
+        {
+          "type": "competition",
+          "id": "chang-junior-cup-u13",
+          "label": "Chang Junior Cup (U13)",
+          "subtitle": "(ช้าง จูเนียร์ คัพ)"
+        },
+        {
+          "type": "competition",
           "id": "thai-youth-fa-cup-u17",
           "label": "Coke Cup (U17)",
           "subtitle": "(ฟุตบอลเยาวชน โค้กคัพ)"
@@ -350,6 +410,18 @@
           "id": "thai-youth-league-cup-u18",
           "label": "7HD Champion Cup (U18)",
           "subtitle": "(ฟุตบอลนักเรียน ช่อง 7 สี)"
+        },
+        {
+          "type": "competition",
+          "id": "bcfc-youth-cup-u18",
+          "label": "BCFC Youth Cup (U18)",
+          "subtitle": "(สโสมรบางกอกซิตี้ ยูธ คัพ)"
+        },
+        {
+          "type": "competition",
+          "id": "bgpu-youth-cup-u19",
+          "label": "BGPU Youth Cup (U19)",
+          "subtitle": "(สโมสรบางกอกกล๊าส ยูธ คัพ)"
         }
       ]
     },
@@ -357,6 +429,18 @@
       "title": "College Cup",
       "subtitle": null,
       "items": [
+        {
+          "type": "competition",
+          "id": "thai-student-games-u18",
+          "label": "Thailand Student Games (U18)",
+          "subtitle": "(กีฬานักเรียนแห่งชาติ โดย กรมพลฯ)"
+        },
+        {
+          "type": "competition",
+          "id": "thai-national-youth-games-u18",
+          "label": "National Youth Games (U18)",
+          "subtitle": "(กีฬาเยาวชนแห่งชาติ โดย กกท.)"
+        },
         {
           "type": "competition",
           "id": "thai-college-cup-u19",
@@ -6587,6 +6671,366 @@
       ]
     },
     {
+      "id": "thai-national-youth-games-u18",
+      "name": "Thailand National Youth Games (U18)",
+      "short_name": "U18 NYG",
+      "section": "School League (DPE)",
+      "category": "Youth",
+      "kind": "cup",
+      "age_group": "U18",
+      "sort_order": 255,
+      "active": true,
+      "official_name": "Thailand National Youth Games (U18) - Men's Football",
+      "aliases": [
+        "กีฬาเยาวชนแห่งชาติ (ฟุตบอลชาย)",
+        "National Youth Games"
+      ],
+      "group_label": "School League (DPE)",
+      "description": "Men's football tournament at the Thailand National Youth Games, organised by the Sports Authority of Thailand (SAT). Records shown here are for the 41st edition (Surat Thani Games, Buddhist Era 2569) as supplied by the owner.",
+      "source_ids": [
+        "owner-nyg-2026"
+      ],
+      "seasons": [
+        {
+          "id": "2026",
+          "label": "2569 (41st, Surat Thani)",
+          "is_current": true,
+          "verified": false,
+          "captured_at": "2026-11-28",
+          "age_group": "U18",
+          "source_ids": [
+            "owner-nyg-2026"
+          ],
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "Thailand National Youth Games (U18) Men's Football 2569",
+            "sponsor": "กีฬาเยาวชนแห่งชาติ โดย กกท.",
+            "teams_count": null,
+            "prize": "",
+            "reward": "Gold: Nonthaburi. Silver: Sisaket. Shared bronze: Udon Thani, Prachuap Khiri Khan.",
+            "rounds": [
+              {
+                "id": "round-nyg-u18-2026-group-stage",
+                "name": "Group stage (sample)",
+                "date_label": "5-10 May 2026",
+                "clubs": null,
+                "status": "done",
+                "note": "Partial sample results supplied by the owner; full group listings and standings are not available.",
+                "sort_order": 0
+              },
+              {
+                "id": "round-nyg-u18-2026-quarter-finals",
+                "name": "Quarter-finals",
+                "date_label": "12 May 2026",
+                "clubs": 8,
+                "status": "done",
+                "note": "Only two quarter-final results were supplied; Nonthaburi and Udon Thani reached the semi-finals from unlisted matches.",
+                "sort_order": 1
+              },
+              {
+                "id": "round-nyg-u18-2026-semi-finals",
+                "name": "Semi-finals",
+                "date_label": "14 May 2026",
+                "clubs": 4,
+                "status": "done",
+                "note": "The Prachuap Khiri Khan vs Sisaket result was reported without a score.",
+                "sort_order": 2
+              },
+              {
+                "id": "round-nyg-u18-2026-final",
+                "name": "Final",
+                "date_label": "16 May 2026",
+                "clubs": 2,
+                "status": "done",
+                "note": "Champion (gold): Nonthaburi. Runner-up (silver): Sisaket.",
+                "sort_order": 3
+              }
+            ],
+            "ties": [
+              {
+                "id": "tie-nyg-u18-2026-group-songkhla-nakhon-sawan",
+                "round_id": "round-nyg-u18-2026-group-stage",
+                "stage": "Group stage (sample)",
+                "home_name": "Songkhla",
+                "away_name": "Nakhon Sawan",
+                "home_goals": 1,
+                "away_goals": 3,
+                "status": "FT",
+                "note": "Owner-supplied sample group result.",
+                "sort_order": 1
+              },
+              {
+                "id": "tie-nyg-u18-2026-group-prachuap-khon-kaen",
+                "round_id": "round-nyg-u18-2026-group-stage",
+                "stage": "Group stage (sample)",
+                "home_name": "Prachuap Khiri Khan",
+                "away_name": "Khon Kaen",
+                "home_goals": 1,
+                "away_goals": 0,
+                "status": "FT",
+                "note": "Owner-supplied sample group result.",
+                "sort_order": 2
+              },
+              {
+                "id": "tie-nyg-u18-2026-group-surat-thani-suphan-buri",
+                "round_id": "round-nyg-u18-2026-group-stage",
+                "stage": "Group stage (sample)",
+                "home_name": "Surat Thani",
+                "away_name": "Suphan Buri",
+                "home_goals": 7,
+                "away_goals": 6,
+                "status": "FT",
+                "note": "Owner-supplied sample group result.",
+                "sort_order": 3
+              },
+              {
+                "id": "tie-nyg-u18-2026-group-udon-thani-pattani",
+                "round_id": "round-nyg-u18-2026-group-stage",
+                "stage": "Group stage (sample)",
+                "home_name": "Udon Thani",
+                "away_name": "Pattani",
+                "home_goals": 2,
+                "away_goals": 1,
+                "status": "FT",
+                "note": "Owner-supplied sample group result.",
+                "sort_order": 4
+              },
+              {
+                "id": "tie-nyg-u18-2026-group-samut-prakan-sukhothai",
+                "round_id": "round-nyg-u18-2026-group-stage",
+                "stage": "Group stage (sample)",
+                "home_name": "Samut Prakan",
+                "away_name": "Sukhothai",
+                "home_goals": 2,
+                "away_goals": 0,
+                "status": "FT",
+                "note": "Owner-supplied sample group result.",
+                "sort_order": 5
+              },
+              {
+                "id": "tie-nyg-u18-2026-group-sisaket-chumphon",
+                "round_id": "round-nyg-u18-2026-group-stage",
+                "stage": "Group stage (sample)",
+                "home_name": "Sisaket",
+                "away_name": "Chumphon",
+                "home_goals": 4,
+                "away_goals": 0,
+                "status": "FT",
+                "note": "Owner-supplied sample group result.",
+                "sort_order": 6
+              },
+              {
+                "id": "tie-nyg-u18-2026-quarter-final-sisaket-lamphun",
+                "round_id": "round-nyg-u18-2026-quarter-finals",
+                "stage": "Quarter-finals",
+                "home_name": "Sisaket",
+                "away_name": "Lamphun",
+                "home_goals": 3,
+                "away_goals": 2,
+                "status": "FT",
+                "note": "Sisaket won 3-2.",
+                "sort_order": 1
+              },
+              {
+                "id": "tie-nyg-u18-2026-quarter-final-surat-thani-prachuap",
+                "round_id": "round-nyg-u18-2026-quarter-finals",
+                "stage": "Quarter-finals",
+                "home_name": "Surat Thani",
+                "away_name": "Prachuap Khiri Khan",
+                "home_goals": 2,
+                "away_goals": 2,
+                "status": "FT (pens)",
+                "note": "Draw 2-2; Prachuap Khiri Khan won 5-6 on penalties (reported shootout score).",
+                "sort_order": 2,
+                "home_penalties": 5,
+                "away_penalties": 6,
+                "winner_name": "Prachuap Khiri Khan",
+                "winner_basis": "penalty shootout"
+              },
+              {
+                "id": "tie-nyg-u18-2026-semi-final-udon-thani-nonthaburi",
+                "round_id": "round-nyg-u18-2026-semi-finals",
+                "stage": "Semi-finals",
+                "home_name": "Udon Thani",
+                "away_name": "Nonthaburi",
+                "home_goals": 0,
+                "away_goals": 1,
+                "status": "FT",
+                "note": "Nonthaburi won 1-0 and advanced to the final.",
+                "sort_order": 1,
+                "winner_name": "Nonthaburi",
+                "winner_basis": "full time"
+              },
+              {
+                "id": "tie-nyg-u18-2026-semi-final-prachuap-sisaket",
+                "round_id": "round-nyg-u18-2026-semi-finals",
+                "stage": "Semi-finals",
+                "home_name": "Prachuap Khiri Khan",
+                "away_name": "Sisaket",
+                "home_goals": null,
+                "away_goals": null,
+                "status": "Unavailable",
+                "note": "Sisaket won; the score was not published.",
+                "sort_order": 2,
+                "score_status": "unavailable",
+                "winner_name": "Sisaket",
+                "winner_basis": "reported winner (score unavailable)"
+              },
+              {
+                "id": "tie-nyg-u18-2026-final-nonthaburi-sisaket",
+                "round_id": "round-nyg-u18-2026-final",
+                "stage": "Final",
+                "home_name": "Nonthaburi",
+                "away_name": "Sisaket",
+                "home_goals": 1,
+                "away_goals": 0,
+                "status": "FT",
+                "note": "Nonthaburi won 1-0 for gold. Goal: Supakit Thinwongdaeng (ศุภกิจ ถิ่นวงศ์แดง) 88'.",
+                "sort_order": 1,
+                "winner_name": "Nonthaburi",
+                "winner_basis": "final"
+              }
+            ],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    },
+    {
+      "id": "thai-student-games-u18",
+      "name": "Thailand Student Games (U18)",
+      "short_name": "U18 TSG",
+      "section": "School League (DPE)",
+      "category": "Youth",
+      "kind": "cup",
+      "age_group": "U18",
+      "sort_order": 257,
+      "active": true,
+      "official_name": "Thailand Student Games (U18) - Men's Football",
+      "aliases": [
+        "กีฬานักเรียนแห่งชาติ (ฟุตบอลชาย)",
+        "Student Games"
+      ],
+      "group_label": "School League (DPE)",
+      "description": "Men's football tournament at the Thailand Student Games, organised by the Department of Physical Education. Records shown here are for the 45th edition (Khon Buriram Games, Buddhist Era 2569) as supplied by the owner. Women's football and BE 2570 data are intentionally not included.",
+      "source_ids": [
+        "owner-tsg-2026"
+      ],
+      "seasons": [
+        {
+          "id": "2026",
+          "label": "2569 (45th, Khon Buriram Games)",
+          "is_current": true,
+          "verified": false,
+          "captured_at": "2026-11-28",
+          "age_group": "U18",
+          "source_ids": [
+            "owner-tsg-2026"
+          ],
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "Thailand Student Games (U18) Men's Football 2569",
+            "sponsor": "กีฬานักเรียนแห่งชาติ โดยกรมพลฯ",
+            "teams_count": null,
+            "prize": "",
+            "reward": "Gold: Zone 10 Bangkok (เขต 10 กรุงเทพมหานคร). Silver: Zone 2 Chonburi (เขต 2 ชลบุรี).",
+            "rounds": [
+              {
+                "id": "round-tsg-u18-2026-group-stage",
+                "name": "Group stage (sample)",
+                "date_label": "6-7 Feb 2026",
+                "clubs": null,
+                "status": "done",
+                "note": "Partial sample results supplied by the owner; full group listings and standings are not available.",
+                "sort_order": 0
+              },
+              {
+                "id": "round-tsg-u18-2026-quarter-finals",
+                "name": "Quarter-finals",
+                "date_label": "7 Feb 2026",
+                "clubs": 8,
+                "status": "done",
+                "note": "Only one quarter-final result was supplied; other finalists' paths were not provided.",
+                "sort_order": 1
+              },
+              {
+                "id": "round-tsg-u18-2026-final",
+                "name": "Final",
+                "date_label": "12 Feb 2026",
+                "clubs": 2,
+                "status": "done",
+                "note": "Champion (gold): Zone 10 Bangkok. Runner-up (silver): Zone 2 Chonburi.",
+                "sort_order": 3
+              }
+            ],
+            "ties": [
+              {
+                "id": "tie-tsg-u18-2026-group-nakhon-pathom-nakhon-ratchasima",
+                "round_id": "round-tsg-u18-2026-group-stage",
+                "stage": "Group stage (sample)",
+                "home_name": "เขต 7 นครปฐม",
+                "away_name": "เขต 3 นครราชสีมา",
+                "home_goals": 2,
+                "away_goals": 1,
+                "status": "FT",
+                "note": "Owner-supplied sample group result.",
+                "sort_order": 1
+              },
+              {
+                "id": "tie-tsg-u18-2026-group-phang-nga-nakhon-pathom",
+                "round_id": "round-tsg-u18-2026-group-stage",
+                "stage": "Group stage (sample)",
+                "home_name": "เขต 8 พังงา",
+                "away_name": "เขต 7 นครปฐม",
+                "home_goals": 2,
+                "away_goals": 2,
+                "status": "FT (pens)",
+                "note": "Draw 2-2; Phang Nga won 6-5 on penalties.",
+                "sort_order": 2,
+                "home_penalties": 6,
+                "away_penalties": 5,
+                "winner_name": "เขต 8 พังงา",
+                "winner_basis": "penalty shootout"
+              },
+              {
+                "id": "tie-tsg-u18-2026-quarter-final-samut-prakan-buriram",
+                "round_id": "round-tsg-u18-2026-quarter-finals",
+                "stage": "Quarter-finals",
+                "home_name": "เขต 1 สมุทรปราการ",
+                "away_name": "เขต 3 บุรีรัมย์",
+                "home_goals": 7,
+                "away_goals": 2,
+                "status": "FT",
+                "note": "Samut Prakan won 7-2.",
+                "sort_order": 1
+              },
+              {
+                "id": "tie-tsg-u18-2026-final-bangkok-chonburi",
+                "round_id": "round-tsg-u18-2026-final",
+                "stage": "Final",
+                "home_name": "เขต 10 กรุงเทพมหานคร",
+                "away_name": "เขต 2 ชลบุรี",
+                "home_goals": 4,
+                "away_goals": 1,
+                "status": "FT",
+                "note": "Zone 10 Bangkok won 4-1 for gold.",
+                "sort_order": 1,
+                "winner_name": "เขต 10 กรุงเทพมหานคร",
+                "winner_basis": "final"
+              }
+            ],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    },
+    {
       "id": "thai-school-super-cup-u23",
       "name": "Thai School Champion Cup (U23)",
       "short_name": "Super Cup",
@@ -6653,6 +7097,184 @@
                 "winner_basis": "final"
               }
             ],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    },
+    {
+      "id": "bcfc-youth-cup-u18",
+      "name": "BCFC Youth Cup (U18)",
+      "short_name": "U18",
+      "section": "Youth Cup",
+      "category": "Youth",
+      "kind": "cup",
+      "age_group": "U18",
+      "sort_order": 175,
+      "active": true,
+      "official_name": "BCFC Youth Cup (U18)",
+      "aliases": ["Bangkok City Thailand Youth Cup U18"],
+      "group_label": "Youth Cup",
+      "description": "Bangkok City FC youth cup; latest completed U18 final result found in the searchable sources.",
+      "source_ids": ["bcfc-youth-cup-2025"],
+      "seasons": [
+        {
+          "id": "2024",
+          "label": "2024",
+          "is_current": false,
+          "verified": false,
+          "captured_at": "2026-11-28",
+          "age_group": "U18",
+          "source_ids": ["bcfc-youth-cup-2025"],
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "Bangkok City Thailand Youth Cup 2024 U18",
+            "sponsor": "",
+            "teams_count": 16,
+            "prize": "",
+            "reward": "Winner's trophy and scholarship",
+            "rounds": [
+              {"id": "round-bcfc-youth-cup-u18-2024-final", "name": "Final", "date_label": "14 Jul 2024", "clubs": 2, "status": "done", "note": "Latest completed U18 final result found.", "sort_order": 1}
+            ],
+            "ties": [
+              {"id": "tie-bcfc-youth-cup-u18-2024-final-rajdamnern-sriracha", "round_id": "round-bcfc-youth-cup-u18-2024-final", "stage": "Final", "home_name": "Rajdamnern Commercial College", "away_name": "Sriracha Stronger", "home_goals": 1, "away_goals": 1, "status": "FT (pens)", "note": "Rajdamnern Commercial College won 4-3 on penalties.", "sort_order": 1, "home_penalties": 4, "away_penalties": 3, "winner_name": "Rajdamnern Commercial College", "winner_basis": "penalty shootout"}
+            ],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    },
+    {
+      "id": "singha-junior-cup-u13",
+      "name": "Singha Junior Cup (U13)",
+      "short_name": "U13",
+      "section": "Youth Cup",
+      "category": "Youth",
+      "kind": "cup",
+      "age_group": "U13",
+      "sort_order": 170,
+      "active": true,
+      "official_name": "Singha Junior Cup (U13)",
+      "aliases": ["Singha Junior Cup"],
+      "group_label": "Youth Cup",
+      "description": "National seven-a-side youth cup; latest searchable completed edition.",
+      "source_ids": ["singha-junior-2025"],
+      "seasons": [
+        {
+          "id": "2025",
+          "label": "2025",
+          "is_current": false,
+          "verified": false,
+          "captured_at": "2026-11-28",
+          "age_group": "U13",
+          "source_ids": ["singha-junior-2025"],
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "Singha Junior Cup 2025 (26th edition)",
+            "sponsor": "Singha",
+            "teams_count": 10,
+            "prize": "฿50,000 (Champion)",
+            "reward": "Thai League match experience",
+            "rounds": [
+              {"id": "round-singha-junior-cup-u13-2025-final", "name": "Final", "date_label": "18 Oct 2025", "clubs": 2, "status": "done", "note": "Latest searchable completed national final.", "sort_order": 1}
+            ],
+            "ties": [
+              {"id": "tie-singha-junior-cup-u13-2025-final-bangkok-christian-chainat", "round_id": "round-singha-junior-cup-u13-2025-final", "stage": "Final", "home_name": "Bangkok Christian College", "away_name": "Chainat Provincial Administrative Organization School", "home_goals": 3, "away_goals": 1, "status": "FT", "note": "Latest searchable final result.", "sort_order": 1, "winner_name": "Bangkok Christian College", "winner_basis": "final"}
+            ],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    },
+    {
+      "id": "chang-junior-cup-u13",
+      "name": "Chang Junior Cup (U13)",
+      "short_name": "U13",
+      "section": "Youth Cup",
+      "category": "Youth",
+      "kind": "cup",
+      "age_group": "U13",
+      "sort_order": 180,
+      "active": true,
+      "official_name": "Chang Junior Cup (U13)",
+      "aliases": ["Chang Junior Cup"],
+      "group_label": "Youth Cup",
+      "description": "National U13 youth cup with regional qualification and a 16-team final stage.",
+      "source_ids": ["chang-junior-2026"],
+      "seasons": [
+        {
+          "id": "2026",
+          "label": "2026",
+          "is_current": true,
+          "verified": false,
+          "captured_at": "2026-11-28",
+          "age_group": "U13",
+          "source_ids": ["chang-junior-2026"],
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "Chang Junior Cup 2026",
+            "sponsor": "Chang",
+            "teams_count": 16,
+            "prize": "",
+            "reward": "Dream Prize: England football experience",
+            "rounds": [
+              {"id": "round-chang-junior-cup-u13-2026-final", "name": "Final", "date_label": "14 Jun 2026", "clubs": 2, "status": "done", "note": "Champion: Chonburi FC; runner-up: Buriram United Academy.", "sort_order": 1}
+            ],
+            "ties": [
+              {"id": "tie-chang-junior-cup-u13-2026-final-chonburi-buriram", "round_id": "round-chang-junior-cup-u13-2026-final", "stage": "Final", "home_name": "Chonburi FC", "away_name": "Buriram United Academy", "home_goals": 1, "away_goals": 1, "status": "FT (pens)", "note": "Chonburi won 6-5 on penalties after a 1-1 draw.", "sort_order": 1, "home_penalties": 6, "away_penalties": 5, "winner_name": "Chonburi FC", "winner_basis": "penalty shootout"}
+            ],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    },
+    {
+      "id": "bgpu-youth-cup-u19",
+      "name": "BGPU Youth Cup (U19)",
+      "short_name": "U19",
+      "section": "Youth Cup",
+      "category": "Youth",
+      "kind": "cup",
+      "age_group": "U19",
+      "sort_order": 190,
+      "active": true,
+      "official_name": "BGPU Youth Cup (U19)",
+      "aliases": ["ASSETWISE x BGPU Youth Cup"],
+      "group_label": "Youth Cup",
+      "description": "The requested display is U19; the latest searchable public edition found is reported as U18 in 2025.",
+      "source_ids": ["bgpu-youth-2025"],
+      "seasons": [
+        {
+          "id": "2025",
+          "label": "2025",
+          "is_current": false,
+          "verified": false,
+          "captured_at": "2026-11-28",
+          "age_group": "U19",
+          "source_ids": ["bgpu-youth-2025"],
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "ASSETWISE x BGPU Youth Cup 2025",
+            "sponsor": "AssetWise x BGPU",
+            "teams_count": 16,
+            "prize": "",
+            "reward": "",
+            "rounds": [
+              {"id": "round-bgpu-youth-cup-u19-2025-final", "name": "Final", "date_label": "2025", "clubs": 2, "status": "unavailable", "note": "Latest public source reports the 2025 edition as U18; final result was not added without a reliable source.", "sort_order": 1}
+            ],
+            "ties": [],
             "past_editions": []
           },
           "scorers": [],

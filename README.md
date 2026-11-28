@@ -17,7 +17,7 @@ Thailand Football presents Thai football competitions in one place: organizer gr
 
 The application is a single Rust monolith. The production site runs in PostgreSQL mode on Render Free with Neon PostgreSQL.
 
-As of 28 November 2026 the directory contains 20 active competitions, 196 permanent teams, and 371 season participations.
+As of 28 November 2026 the directory contains 26 active competitions, 202 permanent teams, and 371 season participations.
 
 The directory hierarchy is:
 
@@ -46,11 +46,17 @@ The sidebar uses the official competition labels while keeping the existing comp
 
 ### Youth Cup
 
+- Singha Junior Cup (U13)
+- Chang Junior Cup (U13)
 - Coke Cup (U17)
 - 7HD Champion Cup (U18)
+- BCFC Youth Cup (U18)
+- BGPU Youth Cup (U19)
 
 ### College Cup
 
+- Thailand Student Games (U18)
+- National Youth Games (U18)
 - R-Cheewa Games (U19)
 - U-Champion Cup (23)
 

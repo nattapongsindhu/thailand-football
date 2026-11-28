@@ -469,6 +469,14 @@ fn competition_header(comp: &Competition, season: &Season) -> CompetitionHeaderV
         "thai-youth-league-cup-u18" => Some(("Youth Cup", "7HD Champion Cup (U18)")),
         "thai-college-cup-u19" => Some(("College Cup", "National Vocational Games (U19)")),
         "thai-university-cup-u23" => Some(("College Cup", "U-Champion Cup (23)")),
+        "thai-national-youth-games-u18" => {
+            Some(("College Cup", "Thailand National Youth Games (U18)"))
+        }
+        "thai-student-games-u18" => Some(("College Cup", "Thailand Student Games (U18)")),
+        "singha-junior-cup-u13" => Some(("Youth Cup", "Singha Junior Cup (U13)")),
+        "chang-junior-cup-u13" => Some(("Youth Cup", "Chang Junior Cup (U13)")),
+        "bgpu-youth-cup-u19" => Some(("Youth Cup", "BGPU Youth Cup (U19)")),
+        "bcfc-youth-cup-u18" => Some(("Youth Cup", "BCFC Youth Cup (U18)")),
         _ => None,
     };
     let has_records = !season.groups.is_empty()

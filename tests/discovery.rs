@@ -150,7 +150,7 @@ fn discovery_data_is_valid_and_bounded() {
 }
 
 #[test]
-fn legacy_competitions_are_inactive() {
+fn legacy_competitions_have_no_team_registry_participations() {
     let registry: TeamRegistry =
         load_json(Path::new("data/team_registry.json")).expect("team registry");
     assert!(

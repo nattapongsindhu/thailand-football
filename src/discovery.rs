@@ -320,6 +320,7 @@ pub fn validate(
     let active: HashMap<&str, &Competition> = seed
         .competitions
         .iter()
+        .chain(seed.legacy.iter())
         .filter(|competition| competition.active)
         .map(|competition| (competition.id.as_str(), competition))
         .collect();
@@ -536,11 +537,6 @@ pub fn validate(
             }
         }
     }
-    for legacy in &seed.legacy {
-        if legacy.active {
-            errors.push(format!("legacy competition became active: {}", legacy.id));
-        }
-    }
     if let Some(super_cup) = seed
         .competitions
         .iter()
@@ -578,8 +574,13 @@ pub fn validate(
             warnings.push(format!("missing update status for {}", item.competition_id));
         }
     }
+    let intentionally_hidden = [
+        "thai-youth-champion-cup-u18",
+        "thai-school-super-cup-u23",
+        "thai-champion-cup",
+    ];
     for id in active.keys() {
-        if !nav_ids.contains(*id) {
+        if !nav_ids.contains(*id) && !intentionally_hidden.contains(id) {
             errors.push(format!("active competition missing from sidebar: {id}"));
         }
     }

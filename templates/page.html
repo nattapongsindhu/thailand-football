@@ -20,12 +20,6 @@
         <p class="page-reference">Also referenced as: {{ competition.aliases }}</p>
       {% endif %}
     </div>
-    <div class="page-title-actions">
-      <span class="badge {{ competition.verified_class }}">{{ competition.verified_label }}</span>
-      <span class="badge badge-neutral">{{ competition.category }}</span>
-      {% if competition.is_youth %}<span class="badge badge-neutral">Owner-defined</span>{% endif %}
-      {% if competition.age_label != "" %}<span class="badge badge-neutral">{{ competition.age_label }}</span>{% endif %}
-    </div>
   </div>
 
   <div class="page-meta-row">

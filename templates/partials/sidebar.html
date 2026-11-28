@@ -30,13 +30,13 @@
               </summary>
               <div class="nav-children">
                 {% for child in item.children %}
-                  <a class="nav-link nav-child {% if child.active %}is-active{% endif %}" href="{{ child.href }}" {% if child.active %}aria-current="page"{% endif %}>
+                  {% if child.href != "" %}<a class="nav-link nav-child {% if child.active %}is-active{% endif %}" href="{{ child.href }}" {% if child.active %}aria-current="page"{% endif %}>{% else %}<span class="nav-link nav-child">{% endif %}
                     <span class="nav-dot" aria-hidden="true"></span>
                     <span class="nav-label-wrap">
                       <span class="nav-label">{{ child.label }}</span>
                       {% if child.subtitle != "" %}<span class="nav-sub">{{ child.subtitle }}</span>{% endif %}
                     </span>
-                  </a>
+                  {% if child.href != "" %}</a>{% else %}</span>{% endif %}
                 {% endfor %}
               </div>
             </details>

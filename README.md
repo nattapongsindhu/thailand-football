@@ -17,7 +17,7 @@ Thailand Football presents Thai football competitions in one place: organizer gr
 
 The application is a single Rust monolith. The production site runs in PostgreSQL mode on Render Free with Neon PostgreSQL.
 
-As of 26 November 2026 the directory contains 18 active competitions, 196 permanent teams, and 371 season participations.
+As of 28 November 2026 the directory contains 20 active competitions, 196 permanent teams, and 371 season participations.
 
 The directory hierarchy is:
 
@@ -30,6 +30,8 @@ The directory hierarchy is:
 - Thai League 1
 - Thai League 2
 - Thai League 3
+- Thai League 4 Semi-Pro
+- Thai League 5 Amateur
 - Thai FA Cup
 - Thai League Cup
 - Thai Champion Cup

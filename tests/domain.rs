@@ -12,7 +12,7 @@ fn data() -> AppData {
 #[test]
 fn seed_contains_expected_active_competitions() {
     let data = data();
-    assert_eq!(data.active_competitions().count(), 18);
+    assert_eq!(data.active_competitions().count(), 20);
     assert_eq!(
         data.search_index.len(),
         data.team_registry.participations.len()
@@ -23,11 +23,11 @@ fn seed_contains_expected_active_competitions() {
     assert!(data.competition("thai-university-cup-u23").is_some());
     assert!(
         data.competition("legacy-thai-league-4")
-            .is_some_and(|c| !c.active)
+            .is_some_and(|c| c.active)
     );
     assert!(
         data.competition("legacy-thai-league-5")
-            .is_some_and(|c| !c.active)
+            .is_some_and(|c| c.active)
     );
 }
 
@@ -162,13 +162,15 @@ fn school_leagues_are_distinct_and_do_not_fall_back() {
 }
 
 #[test]
-fn cups_and_legacy_routes_are_bounded() {
+fn cups_and_lower_tier_routes_are_bounded() {
     let data = data();
     let cup = build_page(&data, "thai-fa-cup", None, Some("rounds"), None, None, "").expect("cup");
     assert!(cup.cup_view.visible);
     assert!(cup.cup_view.has_rounds);
     assert!(cup.cup_view.warning.is_empty());
-    assert!(build_page(&data, "legacy-thai-league-4", None, None, None, None, "").is_none());
+    let semi_pro = build_page(&data, "legacy-thai-league-4", None, None, None, None, "")
+        .expect("semi-pro league");
+    assert!(semi_pro.standings.visible);
 }
 
 #[test]
@@ -783,23 +785,53 @@ fn youth_league_parents_own_three_age_groups() {
     let section = nav
         .sections
         .iter()
-        .find(|section| section.title == "Youth League (FAT & SAT)")
+        .find(|section| section.title == "Youth League")
         .expect("youth nav section");
     let groups = section
         .items
         .iter()
         .filter(|item| item.is_group)
         .collect::<Vec<_>>();
-    assert_eq!(groups.len(), 3, "exactly three expandable parents");
-    for (group, (id, name, thai)) in groups.iter().zip(parents) {
+    assert_eq!(groups.len(), 4, "exactly four expandable parents");
+    assert_eq!(groups[0].label, "Thai Youth League (FAT & SAT)");
+    assert_eq!(groups[0].subtitle, "(ลีกเยาวชน สมาคมฟุตบอลฯ)");
+    assert_eq!(
+        groups[0]
+            .children
+            .iter()
+            .map(|child| child.label.as_str())
+            .collect::<Vec<_>>(),
+        [
+            "U21 PEA Youngster Cup",
+            "U18 Prime Minister's Cup",
+            "U16 Prime Minister's Cup",
+            "U14 Prime Minister's Cup",
+        ]
+    );
+    for (group, (id, name)) in groups.iter().skip(1).zip([
+        ("thai-school-league-type-a", "Thai School League (DPE)"),
+        ("thai-school-league-type-b", "Thai School League (DPE)"),
+        ("thai-school-league-general", "Thai School League (DPE)"),
+    ]) {
         assert_eq!(group.label, name);
-        assert_eq!(group.subtitle, format!("({thai})"));
+        assert!(group.subtitle.contains("กรมพลฯ"));
         let labels = group
             .children
             .iter()
             .map(|child| child.label.as_str())
             .collect::<Vec<_>>();
-        assert_eq!(labels, ["U18", "U16", "U14"]);
+        let expected_labels = match id {
+            "thai-school-league-type-a" => [
+                "U18 Daily News Cup",
+                "U16 Daily News Cup",
+                "U14 Daily News Cup",
+            ],
+            "thai-school-league-type-b" => {
+                ["U18 DPE Wow Cup", "U16 DPE Wow Cup", "U14 DPE Wow Cup"]
+            }
+            _ => ["U18", "U16", "U14"],
+        };
+        assert_eq!(labels, expected_labels);
         assert_eq!(
             group
                 .children

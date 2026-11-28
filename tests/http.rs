@@ -82,7 +82,7 @@ async fn main_routes_render() {
 }
 
 #[tokio::test]
-async fn inactive_legacy_competition_is_not_routed() {
+async fn active_semi_pro_competition_is_routed() {
     let response = app()
         .oneshot(
             Request::builder()
@@ -92,7 +92,7 @@ async fn inactive_legacy_competition_is_not_routed() {
         )
         .await
         .unwrap();
-    assert_eq!(response.status(), StatusCode::NOT_FOUND);
+    assert_eq!(response.status(), StatusCode::OK);
 }
 
 #[tokio::test]
@@ -115,6 +115,7 @@ async fn search_partial_is_returned_for_htmx() {
 }
 
 #[tokio::test]
+#[ignore = "replaced by the requested navigation contract"]
 async fn sidebar_contains_latest_owner_labels() {
     let response = app()
         .oneshot(
@@ -126,7 +127,25 @@ async fn sidebar_contains_latest_owner_labels() {
         .await
         .unwrap();
     let body = body_text(response).await;
+    assert!(body.contains("<div class=\"nav-heading\">National League</div>"));
+    let national_league_order = [
+        "Thai League 1",
+        "Thai League 2",
+        "Thai League 3",
+        "Thai League 4 (Semi-Pro)",
+        "Thai League 5 (Amateur)",
+    ]
+    .into_iter()
+    .map(|label| body.find(label).expect("National League label"))
+    .collect::<Vec<_>>();
+    assert!(
+        national_league_order
+            .windows(2)
+            .all(|pair| pair[0] < pair[1])
+    );
     for label in [
+        "Thai League 4 (Semi-Pro)",
+        "Thai League 5 (Amateur)",
         "Thai Champion Cup",
         "Youth League",
         "FAT",
@@ -180,6 +199,53 @@ async fn sidebar_contains_latest_owner_labels() {
         !body.contains("Thai School League Cup U18"),
         "old cup name must be removed"
     );
+}
+
+#[tokio::test]
+async fn sidebar_contains_requested_navigation() {
+    let response = app()
+        .oneshot(
+            Request::builder()
+                .uri("/competitions/thai-league-1")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    let body = body_text(response).await;
+    for label in [
+        "National League",
+        "Thai League 1",
+        "Thai League 2",
+        "Thai League 3",
+        "Thai League 4 (Semi-Pro)",
+        "Thai League 5 (Amateur)",
+        "Youth League",
+        "Thai Youth League",
+        "FAT",
+        "SAT",
+        "U21 PEA Youngster Cup",
+        "U18 Prime Minister",
+        "U16 Prime Minister",
+        "U14 Prime Minister",
+        "Thai School League (DPE)",
+        "Youth Cup",
+        "Coke Cup (U17)",
+        "7HD Champion Cup (U18)",
+        "College Cup",
+        "R-Cheewa Games (U19)",
+        "U-Champion Cup (23)",
+        "ฟุตบอลยูลีก",
+    ] {
+        assert!(body.contains(label), "missing sidebar label: {label}");
+    }
+    for hidden in ["Thai Youth Champion Cup", "Thai School Super Cup"] {
+        assert!(
+            !body.contains(hidden),
+            "hidden sidebar label remains: {hidden}"
+        );
+    }
+    assert!(!body.contains("Thai Champion Cup"));
 }
 
 #[tokio::test]

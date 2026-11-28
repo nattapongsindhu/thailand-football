@@ -224,6 +224,14 @@ const sources = [
     retrieved_at: "2026-11-25", kind: "secondary", note: "Secondary reference.",
   },
   {
+    id: "wikipedia-t4", title: "Thailand Semi-pro League (reference)", url: "https://en.wikipedia.org/wiki/Thailand_Semi-pro_League",
+    retrieved_at: "2026-11-28", kind: "secondary", note: "Secondary reference for the fourth tier and its semi-professional format."
+  },
+  {
+    id: "wikipedia-t5", title: "Thailand Amateur League (reference)", url: "https://en.wikipedia.org/wiki/Thailand_Amateur_League",
+    retrieved_at: "2026-11-28", kind: "secondary", note: "Secondary reference for the fifth tier and its amateur/non-league status."
+  },
+  {
     id: "dpe", title: "Department of Physical Education (reference)", url: "https://www.dpe.go.th/",
     retrieved_at: "2026-11-25", kind: "official", note: "Reference for owner-defined school categories ก./ข./ค./ง.; no records imported.",
   },
@@ -503,11 +511,11 @@ const competitions = competitionDefs.map((def) => {
 const legacyCompetitions = [
   {
     id: "legacy-thai-league-4", name: "Thai League 4 (Semi-Pro)", short_name: "T4",
-    section: "Legacy Archive", category: "Senior", kind: "league", age_group: null,
-    sort_order: 900, active: false, official_name: "Thai League 4 (Semi-Pro)",
+    section: "National League", category: "Senior", kind: "league", age_group: null,
+    sort_order: 70, active: true, official_name: "Thailand Semi-pro League",
     aliases: ["Thai League 4"], group_label: null,
-    description: "Preserved legacy reference. Not shown as an active sidebar competition.",
-    source_ids: ["legacy-import"],
+    description: "Fourth tier of Thai football, organised as a semi-professional pathway toward Thai League 3.",
+    source_ids: ["legacy-import", "wikipedia-t4"],
     seasons: [{
       id: "2026", label: "2026", is_current: false, verified: false, captured_at: "2026-03-22",
       source_ids: ["legacy-import"],
@@ -525,11 +533,11 @@ const legacyCompetitions = [
   },
   {
     id: "legacy-thai-league-5", name: "Thai League 5 (Amateur)", short_name: "T5",
-    section: "Legacy Archive", category: "Senior", kind: "league", age_group: null,
-    sort_order: 910, active: false, official_name: "Thai League 5 (Amateur)",
+    section: "National League", category: "Senior", kind: "league", age_group: null,
+    sort_order: 80, active: true, official_name: "Thailand Amateur League",
     aliases: ["Thailand Amateur League"], group_label: null,
-    description: "Preserved legacy reference. Not shown as an active sidebar competition.",
-    source_ids: ["legacy-import"],
+    description: "Fifth level of Thai football for amateur clubs; participation and records vary by season.",
+    source_ids: ["legacy-import", "wikipedia-t5"],
     seasons: [{
       id: "2026", label: "2026", is_current: false, verified: false, captured_at: "2026-03-22",
       source_ids: ["legacy-import"],
@@ -547,7 +555,11 @@ const legacyCompetitions = [
   },
 ];
 
-const nav = [
+// T4/T5 are now active National League entries, while keeping the extracted
+// object name for compatibility with the legacy source data.
+competitions.push(...legacyCompetitions);
+
+const legacyNav = [
   {
     title: "National League",
     subtitle: null,
@@ -555,9 +567,10 @@ const nav = [
       { type: "competition", id: "thai-league-1" },
       { type: "competition", id: "thai-league-2" },
       { type: "competition", id: "thai-league-3" },
+      { type: "competition", id: "legacy-thai-league-4" },
+      { type: "competition", id: "legacy-thai-league-5" },
       { type: "competition", id: "thai-fa-cup" },
       { type: "competition", id: "thai-league-cup" },
-      { type: "competition", id: "thai-champion-cup" },
     ],
   },
   {
@@ -580,18 +593,18 @@ const nav = [
         type: "group", label: "Thai School League — Type A",
         subtitle: "(ฟุตบอลนักเรียน กรมพลฯ ประเภท ก)",
         children: [
-          { type: "season", id: "thai-school-league-type-a", season: "2026-u18", label: "U18" },
-          { type: "season", id: "thai-school-league-type-a", season: "2026-u16", label: "U16" },
-          { type: "season", id: "thai-school-league-type-a", season: "2026-u14", label: "U14" },
+          { type: "season", id: "thai-school-league-type-a", season: "2026-u18", label: "U18 Daily News Cup" },
+          { type: "season", id: "thai-school-league-type-a", season: "2026-u16", label: "U16 Daily News Cup" },
+          { type: "season", id: "thai-school-league-type-a", season: "2026-u14", label: "U14 Daily News Cup" },
         ],
       },
       {
         type: "group", label: "Thai School League — Type B",
         subtitle: "(ฟุตบอลนักเรียน กรมพลฯ ประเภท ข)",
         children: [
-          { type: "season", id: "thai-school-league-type-b", season: "2026-u18", label: "U18" },
-          { type: "season", id: "thai-school-league-type-b", season: "2026-u16", label: "U16" },
-          { type: "season", id: "thai-school-league-type-b", season: "2026-u14", label: "U14" },
+          { type: "season", id: "thai-school-league-type-b", season: "2026-u18", label: "U18 DPE Wow Cup" },
+          { type: "season", id: "thai-school-league-type-b", season: "2026-u16", label: "U16 DPE Wow Cup" },
+          { type: "season", id: "thai-school-league-type-b", season: "2026-u14", label: "U14 DPE Wow Cup" },
         ],
       },
       {
@@ -610,6 +623,78 @@ const nav = [
   },
 ];
 
+const nav = [
+  {
+    title: "National League",
+    subtitle: null,
+    items: [
+      { type: "competition", id: "thai-league-1" },
+      { type: "competition", id: "thai-league-2" },
+      { type: "competition", id: "thai-league-3" },
+      { type: "competition", id: "legacy-thai-league-4" },
+      { type: "competition", id: "legacy-thai-league-5" },
+      { type: "competition", id: "thai-fa-cup" },
+      { type: "competition", id: "thai-league-cup" },
+      { type: "competition", id: "thai-champion-cup" },
+    ],
+  },
+  {
+    title: "Youth League",
+    subtitle: null,
+    items: [
+      {
+        type: "group", label: "Thai Youth League (FAT & SAT)", subtitle: "(ลีกเยาวชน สมาคมฟุตบอลฯ)",
+        children: [
+          { type: "label", label: "U21 PEA Youngster Cup" },
+          { type: "season", id: "thai-youth-league-u18", season: "2026-u18", label: "U18 Prime Minister's Cup" },
+          { type: "season", id: "thai-youth-league-u16", season: "2026-u16", label: "U16 Prime Minister's Cup" },
+          { type: "season", id: "thai-youth-league-u14", season: "2026-u14", label: "U14 Prime Minister's Cup" },
+        ],
+      },
+      {
+        type: "group", label: "Thai School League (DPE)", subtitle: "(ฟุตบอลนักเรียน กรมพลฯ ก)",
+        children: [
+          { type: "season", id: "thai-school-league-type-a", season: "2026-u18", label: "U18" },
+          { type: "season", id: "thai-school-league-type-a", season: "2026-u16", label: "U16" },
+          { type: "season", id: "thai-school-league-type-a", season: "2026-u14", label: "U14" },
+        ],
+      },
+      {
+        type: "group", label: "Thai School League (DPE)", subtitle: "(ฟุตบอลนักเรียน กรมพลฯ ข)",
+        children: [
+          { type: "season", id: "thai-school-league-type-b", season: "2026-u18", label: "U18" },
+          { type: "season", id: "thai-school-league-type-b", season: "2026-u16", label: "U16" },
+          { type: "season", id: "thai-school-league-type-b", season: "2026-u14", label: "U14" },
+        ],
+      },
+      {
+        type: "group", label: "Thai School League (DPE)", subtitle: "(ฟุตบอลนักเรียน กรมพลฯ ทั่วไป)",
+        children: [
+          { type: "season", id: "thai-school-league-general", season: "2026-u18", label: "U18" },
+          { type: "season", id: "thai-school-league-general", season: "2026-u16", label: "U16" },
+          { type: "season", id: "thai-school-league-general", season: "2026-u14", label: "U14" },
+        ],
+      },
+    ],
+  },
+  {
+    title: "Youth Cup",
+    subtitle: null,
+    items: [
+      { type: "competition", id: "thai-youth-fa-cup-u17", label: "Coke Cup (U17)", subtitle: "(ฟุตบอลเยาวชน โค้กคัพ)" },
+      { type: "competition", id: "thai-youth-league-cup-u18", label: "7HD Champion Cup (U18)", subtitle: "(ฟุตบอลนักเรียน ช่อง 7 สี)" },
+    ],
+  },
+  {
+    title: "College Cup",
+    subtitle: null,
+    items: [
+      { type: "competition", id: "thai-college-cup-u19", label: "R-Cheewa Games (U19)", subtitle: "(ฟุตบอลอาชีวะเกมส์)" },
+      { type: "competition", id: "thai-university-cup-u23", label: "U-Champion Cup (23)", subtitle: "(ฟุตบอลยูลีก, ระดับมหาวิทยาลัย)" },
+    ],
+  },
+];
+
 const seed = {
   meta: {
     app: "Thailand Football",
@@ -619,7 +704,7 @@ const seed = {
     legacy_sha256: sha256,
     notes: [
       "Imported records preserve the reference values; they are not presented as independently verified.",
-      "T4/T5 are preserved as inactive legacy competitions and are not active sidebar entries.",
+      "T4/T5 are active National League entries; imported tables remain unverified until independently checked.",
       "Youth categories are owner-defined organizational labels and have no imported records.",
       "School competitions use Type A, Type B and General; age groups are season-level dimensions.",
     ],
@@ -628,7 +713,7 @@ const seed = {
   nav,
   competitions,
   news,
-  legacy: legacyCompetitions,
+  legacy: [],
 };
 
 fs.mkdirSync(path.join(ROOT, "data"), { recursive: true });

@@ -41,7 +41,7 @@
 
 - Source snapshot: `C:\Users\BMW\Videos\Thai League (T1-T5)\thai_league_05.html`
 - SHA-256: `c7cf3e61c59760463d085006676e010a84262b7776699490c5b9e81c3322cd3e`
-- Active competitions: 18
+- Active competitions: 20
 - Active team/standing rows: 69
 - Search entries: 365
 - News articles: 13
@@ -76,10 +76,10 @@
 - Youth/university cup records: Coke Cup U17 quarter-finals, semi-finals and final (champion Assumption United); 7HD Champion Cup 2026 quarter-final draw (matches 30 Nov 2026, status Upcoming); 31st Jaturamitr Samakkhi 2025 full matchdays and final (champion Debsirin School); Chang U-Champion Cup 2026 quarter-finals, semi-finals and final (champion Thailand National Sports University).
 - Discovery candidates: 379 in inbox
 - Discovery news metadata: 42 items
-- Source registry: 18 competitions; 8 public sources fetched, 0 failed
+- Source registry: 18 competitions; 10 public sources referenced, 0 failed
 - Curated source file: `data/discovery/curated_verified_teams.json` (330 participations before merge)
 - Research log: `data/discovery/reports/team-list-research-2026-11-25.md`
-- T4/T5 legacy records: preserved in `data/legacy_t4_t5.json` and inactive
+- T4/T5 imported records: active in the National League sidebar and preserved in `data/legacy_t4_t5.json`; tables remain unverified
 - Imported standings and legacy values remain marked unverified; FA Cup and League Cup entries/results are `verified_secondary`.
 
 ### Known data limitations

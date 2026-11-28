@@ -379,6 +379,20 @@ pub fn build_nav(data: &AppData, active_id: Option<&str>, active_season: Option<
                 let mut children = Vec::new();
                 let mut open = false;
                 for child in &item.children {
+                    if child.id.is_none() {
+                        if let Some(label) = &child.label {
+                            children.push(NavItemView {
+                                label: label.clone(),
+                                subtitle: child.subtitle.clone().unwrap_or_default(),
+                                href: String::new(),
+                                active: false,
+                                open: false,
+                                is_group: false,
+                                children: Vec::new(),
+                            });
+                        }
+                        continue;
+                    }
                     if let Some(id) = &child.id
                         && let Some(comp) = data.competition(id)
                     {
@@ -429,7 +443,7 @@ pub fn build_nav(data: &AppData, active_id: Option<&str>, active_season: Option<
                 && let Some(comp) = data.competition(id)
             {
                 items.push(NavItemView {
-                    label: comp.name.clone(),
+                    label: item.label.clone().unwrap_or_else(|| comp.name.clone()),
                     subtitle: item.subtitle.clone().unwrap_or_default(),
                     href: href_competition(&comp.id),
                     active: active_id == Some(comp.id.as_str()),
@@ -450,6 +464,13 @@ pub fn build_nav(data: &AppData, active_id: Option<&str>, active_season: Option<
 }
 
 fn competition_header(comp: &Competition, season: &Season) -> CompetitionHeaderView {
+    let sidebar_header = match comp.id.as_str() {
+        "thai-youth-fa-cup-u17" => Some(("Youth Cup", "Coke Cup (U17)")),
+        "thai-youth-league-cup-u18" => Some(("Youth Cup", "7HD Champion Cup (U18)")),
+        "thai-college-cup-u19" => Some(("College Cup", "National Vocational Games (U19)")),
+        "thai-university-cup-u23" => Some(("College Cup", "U-Champion Cup (23)")),
+        _ => None,
+    };
     let has_records = !season.groups.is_empty()
         || !season.matches.is_empty()
         || season.cup.is_some()
@@ -457,9 +478,13 @@ fn competition_header(comp: &Competition, season: &Season) -> CompetitionHeaderV
         || !season.news_ids.is_empty();
     CompetitionHeaderView {
         id: comp.id.clone(),
-        name: comp.name.clone(),
+        name: sidebar_header
+            .map(|(_, name)| name.to_string())
+            .unwrap_or_else(|| comp.name.clone()),
         short_name: comp.short_name.clone(),
-        section: comp.section.clone(),
+        section: sidebar_header
+            .map(|(section, _)| section.to_string())
+            .unwrap_or_else(|| comp.section.clone()),
         category: comp.category.clone(),
         kind: comp.kind.clone(),
         age_label: season
@@ -467,14 +492,23 @@ fn competition_header(comp: &Competition, season: &Season) -> CompetitionHeaderV
             .clone()
             .or_else(|| comp.age_group.clone())
             .unwrap_or_default(),
-        group_label: comp
-            .group_label
-            .clone()
-            .filter(|group| group != &comp.section)
-            .unwrap_or_default(),
+        group_label: if sidebar_header.is_some() {
+            String::new()
+        } else {
+            comp.group_label
+                .clone()
+                .filter(|group| group != &comp.section)
+                .unwrap_or_default()
+        },
         description: comp.description.clone(),
-        official_name: comp.official_name.clone(),
-        aliases: comp.aliases.join(" · "),
+        official_name: sidebar_header
+            .map(|(_, name)| name.to_string())
+            .unwrap_or_else(|| comp.official_name.clone()),
+        aliases: if sidebar_header.is_some() {
+            String::new()
+        } else {
+            comp.aliases.join(" · ")
+        },
         is_cup: comp.kind == "cup",
         is_youth: comp.category == "Youth",
         verified_label: if season.verified {
@@ -763,7 +797,11 @@ fn cup_view(comp: &Competition, season: &Season) -> CupView {
     };
     CupView {
         visible: true,
-        name: cup.name.clone(),
+        name: if comp.id == "thai-college-cup-u19" {
+            format!("National Vocational Games (U19) {}", season.label)
+        } else {
+            cup.name.clone()
+        },
         sponsor: cup.sponsor.clone(),
         teams_count: cup
             .teams_count

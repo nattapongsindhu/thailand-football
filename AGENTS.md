@@ -95,7 +95,7 @@ Development utilities (Tailwind CLI, Playwright, one-off extraction/import tools
 - Thai Youth FA Cup (U17) and Thai Youth League Cup (U18) belong to the Youth League organizer group.
 - Thai College Cup (U19), Thai University Cup (U23), and Thai School Super Cup (U23) belong to the School League organizer group; do not restore separate Sponsor or Education Cups sections.
 - Owner-defined categories are not evidence of official eligibility or a connected promotion/relegation pyramid.
-- Thai League 4 and Thai League 5 are preserved as inactive legacy data. They must not appear as active sidebar competitions.
+- Thai League 4 Semi-Pro and Thai League 5 Amateur are active National League entries. Their imported tables remain unverified until independently checked.
 - Thai School Super Cup (U23) is the owner-approved traditional Thammasat–Chulalongkorn football match and is active at the bottom of the School League group. Do not generate data for it beyond the sourced latest edition.
 
 ### Data structure

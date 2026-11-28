@@ -176,7 +176,11 @@ impl AppData {
     }
 
     pub fn active_competitions(&self) -> impl Iterator<Item = &Competition> {
-        self.seed.competitions.iter().filter(|c| c.active)
+        self.seed
+            .competitions
+            .iter()
+            .chain(self.seed.legacy.iter())
+            .filter(|c| c.active)
     }
 
     pub fn season<'a>(

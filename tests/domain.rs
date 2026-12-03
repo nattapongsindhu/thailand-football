@@ -88,11 +88,7 @@ fn cup_rounds_are_displayed_reverse_chronologically() {
         ("thai-league-cup", "Final", "1st Qualification Round"),
         ("thai-champion-cup", "Final", "Final"),
         ("thai-youth-fa-cup-u17", "Final", "Quarter-finals"),
-        (
-            "thai-youth-league-cup-u18",
-            "Quarter-finals",
-            "Quarter-finals",
-        ),
+        ("thai-youth-league-cup-u18", "Final", "Quarter-finals"),
         ("thai-youth-champion-cup-u18", "Final", "Matchday 1"),
         ("thai-college-cup-u19", "Final", "Quarter-finals"),
         ("thai-university-cup-u23", "Final", "Quarter-finals"),
@@ -554,21 +550,32 @@ fn youth_and_university_cups_have_verified_match_records() {
         "",
     )
     .expect("7HD Cup");
-    assert_eq!(seven_hd.cup_view.rounds.len(), 1);
-    assert_eq!(seven_hd.cup_view.rounds[0].name, "Quarter-finals");
-    assert_eq!(seven_hd.cup_view.rounds[0].status, "upcoming");
-    assert_eq!(seven_hd.cup_view.rounds[0].ties.len(), 4);
+    assert_eq!(seven_hd.cup_view.rounds.len(), 3);
+    let seven_hd_final = &seven_hd.cup_view.rounds[0];
+    assert_eq!(seven_hd_final.name, "Final");
+    assert_eq!(seven_hd_final.status, "upcoming");
+    assert_eq!(seven_hd_final.ties.len(), 1);
+    assert_eq!(seven_hd_final.ties[0].home, "Tha Kham Pittayakhom School");
+    assert_eq!(seven_hd_final.ties[0].away, "Debsirin School");
+    assert_eq!(seven_hd_final.ties[0].score, "TBD");
+    let seven_hd_semi = &seven_hd.cup_view.rounds[1];
+    assert_eq!(seven_hd_semi.name, "Semi-finals");
+    assert_eq!(seven_hd_semi.status, "done");
+    assert_eq!(seven_hd_semi.ties.len(), 2);
+    assert_eq!(seven_hd_semi.ties[0].score, "3 - 1");
+    assert_eq!(seven_hd_semi.ties[1].score, "2 - 1");
+    let seven_hd_quarter = &seven_hd.cup_view.rounds[2];
+    assert_eq!(seven_hd_quarter.name, "Quarter-finals");
+    assert_eq!(seven_hd_quarter.status, "done");
+    assert_eq!(seven_hd_quarter.ties.len(), 4);
+    assert!(seven_hd_quarter.ties.iter().any(|tie| {
+        tie.home == "Debsirin School" && tie.away == "Kanthararom School" && tie.score == "3 - 2"
+    }));
     assert!(
-        seven_hd.cup_view.rounds[0]
+        seven_hd_quarter
             .ties
             .iter()
-            .all(|tie| { tie.score == "TBD" && tie.status == "Upcoming" && tie.winner.is_empty() })
-    );
-    assert!(
-        seven_hd.cup_view.rounds[0]
-            .ties
-            .iter()
-            .any(|tie| { tie.home == "Debsirin School" && tie.away == "Kanthararom School" })
+            .any(|tie| { tie.home == "Assumption College Thonburi" && tie.score == "6 - 3" })
     );
 
     let jaturamitr = build_page(

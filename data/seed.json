@@ -6403,9 +6403,27 @@
                 "name": "Quarter-finals",
                 "date_label": "30 Nov 2026",
                 "clubs": 8,
-                "status": "upcoming",
-                "note": "Quarter-final draw announced 22 Nov 2026 at Supachalasai; semi-finals 2 Dec and final 6 Dec 2026.",
+                "status": "done",
+                "note": "4 matches · 24 goals",
                 "sort_order": 1
+              },
+              {
+                "id": "round-thai-youth-league-cup-u18-semi-finals",
+                "name": "Semi-finals",
+                "date_label": "2 Dec 2026",
+                "clubs": 4,
+                "status": "done",
+                "note": "2 matches · 7 goals",
+                "sort_order": 2
+              },
+              {
+                "id": "round-thai-youth-league-cup-u18-final",
+                "name": "Final",
+                "date_label": "6 Dec 2026",
+                "clubs": 2,
+                "status": "upcoming",
+                "note": "Scheduled 6 Dec 2026",
+                "sort_order": 3
               }
             ],
             "ties": [
@@ -6415,11 +6433,13 @@
                 "stage": "Quarter-finals",
                 "home_name": "Assumption College Thonburi",
                 "away_name": "Assumption College",
-                "home_goals": null,
-                "away_goals": null,
-                "status": "Upcoming",
+                "home_goals": 6,
+                "away_goals": 3,
+                "status": "FT",
                 "note": "",
-                "sort_order": 1
+                "sort_order": 1,
+                "winner_name": "Assumption College Thonburi",
+                "winner_basis": "full time"
               },
               {
                 "id": "tie-thai-youth-league-cup-u18-quarter-final-tha-kham-assumption-sriracha",
@@ -6427,11 +6447,13 @@
                 "stage": "Quarter-finals",
                 "home_name": "Tha Kham Pittayakhom School",
                 "away_name": "Assumption College Sriracha",
-                "home_goals": null,
-                "away_goals": null,
-                "status": "Upcoming",
+                "home_goals": 2,
+                "away_goals": 1,
+                "status": "FT",
                 "note": "",
-                "sort_order": 2
+                "sort_order": 2,
+                "winner_name": "Tha Kham Pittayakhom School",
+                "winner_basis": "full time"
               },
               {
                 "id": "tie-thai-youth-league-cup-u18-quarter-final-wichutit-wat-sutthi",
@@ -6439,11 +6461,13 @@
                 "stage": "Quarter-finals",
                 "home_name": "Wichutit School",
                 "away_name": "Wat Sutthi Wararam School",
-                "home_goals": null,
-                "away_goals": null,
-                "status": "Upcoming",
+                "home_goals": 6,
+                "away_goals": 1,
+                "status": "FT",
                 "note": "",
-                "sort_order": 3
+                "sort_order": 3,
+                "winner_name": "Wichutit School",
+                "winner_basis": "full time"
               },
               {
                 "id": "tie-thai-youth-league-cup-u18-quarter-final-debsirin-kanthararom",
@@ -6451,11 +6475,53 @@
                 "stage": "Quarter-finals",
                 "home_name": "Debsirin School",
                 "away_name": "Kanthararom School",
+                "home_goals": 3,
+                "away_goals": 2,
+                "status": "FT",
+                "note": "",
+                "sort_order": 4,
+                "winner_name": "Debsirin School",
+                "winner_basis": "full time"
+              },
+              {
+                "id": "tie-thai-youth-league-cup-u18-semi-final-tha-kham-assumption-thonburi",
+                "round_id": "round-thai-youth-league-cup-u18-semi-finals",
+                "stage": "Semi-finals",
+                "home_name": "Tha Kham Pittayakhom School",
+                "away_name": "Assumption College Thonburi",
+                "home_goals": 3,
+                "away_goals": 1,
+                "status": "FT",
+                "note": "",
+                "sort_order": 1,
+                "winner_name": "Tha Kham Pittayakhom School",
+                "winner_basis": "full time"
+              },
+              {
+                "id": "tie-thai-youth-league-cup-u18-semi-final-debsirin-wichutit",
+                "round_id": "round-thai-youth-league-cup-u18-semi-finals",
+                "stage": "Semi-finals",
+                "home_name": "Debsirin School",
+                "away_name": "Wichutit School",
+                "home_goals": 2,
+                "away_goals": 1,
+                "status": "FT",
+                "note": "",
+                "sort_order": 2,
+                "winner_name": "Debsirin School",
+                "winner_basis": "full time"
+              },
+              {
+                "id": "tie-thai-youth-league-cup-u18-final-tha-kham-debsirin",
+                "round_id": "round-thai-youth-league-cup-u18-final",
+                "stage": "Final",
+                "home_name": "Tha Kham Pittayakhom School",
+                "away_name": "Debsirin School",
                 "home_goals": null,
                 "away_goals": null,
                 "status": "Upcoming",
                 "note": "",
-                "sort_order": 4
+                "sort_order": 1
               }
             ],
             "past_editions": []

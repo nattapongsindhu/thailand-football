@@ -682,7 +682,7 @@ const nav = [
     subtitle: null,
     items: [
       { type: "competition", id: "thai-youth-fa-cup-u17", label: "Coke Cup (U17)", subtitle: "(ฟุตบอลเยาวชน โค้กคัพ)" },
-      { type: "competition", id: "thai-youth-league-cup-u18", label: "7HD Champion Cup (U18)", subtitle: "(ฟุตบอลนักเรียน แชมป์กีฬา 7HD)" },
+      { type: "competition", id: "thai-youth-league-cup-u18", label: "7HD Champion Cup (U18)", subtitle: "(ฟุตบอลนักเรียน ช่อง 7 สี)" },
     ],
   },
   {

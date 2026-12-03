@@ -17,7 +17,7 @@ Thailand Football presents Thai football competitions in one place: organizer gr
 
 The application is a single Rust monolith. The production site runs in PostgreSQL mode on Render Free with Neon PostgreSQL.
 
-As of 28 November 2026 the directory contains 26 active competitions, 202 permanent teams, and 371 season participations.
+As of 2 December 2026 the directory contains 26 active competitions, 202 permanent teams, and 371 season participations.
 
 The directory hierarchy is:
 
@@ -49,7 +49,7 @@ The sidebar uses the official competition labels while keeping the existing comp
 - Singha Junior Cup (U13)
 - Chang Junior Cup (U13)
 - Coke Cup (U17)
-- 7HD Champion Cup (U18)
+- 7HD Champion Cup (U18) — Thai label: ฟุตบอลนักเรียน แชมป์กีฬา 7HD
 - BCFC Youth Cup (U18)
 - BGPU Youth Cup (U19)
 
@@ -66,7 +66,7 @@ The sidebar uses the official competition labels while keeping the existing comp
 - Thai League Cup 2025/26: 8 rounds, 79 ties; champion Port FC, runner-up BG Pathum United.
 - National Vocational Games (U19) 2026: 8 teams and 7 knockout ties across quarter-finals, semi-finals, and final; champion Thawee SC.
 - Thai Youth FA Cup (Coke Cup U17) 2026: quarter-finals through final; champion Assumption United.
-- Thai Youth League Cup (7HD Champion Cup U18) 2026: quarter-final draw recorded; matches start 30 November 2026.
+- Thai Youth League Cup (7HD Champion Cup U18) 2026: quarter-finals (30 Nov) and semi-finals (2 Dec) recorded with scores; final Tha Kham Pittayakhom School v Debsirin School on 6 December 2026, score TBD.
 - Thai Youth Champion Cup (Jaturamitr Samakkhi) 2025: full matchdays, third-place match, and final; champion Debsirin School.
 - Thai University Cup (Chang U-Champion Cup) 2026: quarter-finals through final; champion Thailand National Sports University.
 - Thai School Super Cup (U23): 75th Thammasat–Chulalongkorn match, 15 February 2025; Thammasat University 2–1 Chulalongkorn University.
@@ -122,7 +122,7 @@ The project does not fabricate teams, fixtures, results, scorers, or champions. 
 - **Mode:** PostgreSQL
 - **Health check:** `/healthz`
 
-The service runs SQLx migrations and imports the seed data and team registry before serving production data. Deployment configuration is managed outside this repository.
+The service runs SQLx migrations at startup. The seed snapshot and team registry are loaded with the `import_seed` and `import-team-registry` binaries before production data is served. Deployment configuration is managed outside this repository.
 
 Render Free may sleep during inactivity. The first request after an idle period may take roughly a minute while the service wakes up.
 

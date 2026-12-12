@@ -40,8 +40,16 @@ fn thai_league_one_page_has_standings_and_no_fallback_news() {
     assert_eq!(page.standings.rows.len(), 16);
     assert_eq!(page.standings.validation_status, "ok");
 
-    let news_page =
-        build_page(&data, "thai-league-1", None, Some("news"), None, None, "").expect("news");
+    let news_page = build_page(
+        &data,
+        "thai-league-1",
+        Some("2025-26"),
+        Some("news"),
+        None,
+        None,
+        "",
+    )
+    .expect("news");
     assert_eq!(news_page.news_view.articles.len(), 5);
 
     let empty_news = build_page(
@@ -56,6 +64,65 @@ fn thai_league_one_page_has_standings_and_no_fallback_news() {
     .expect("empty news");
     assert!(!empty_news.news_view.visible);
     assert_eq!(empty_news.news_view.articles.len(), 0);
+}
+
+#[test]
+fn thai_league_2026_27_snapshot_is_current() {
+    let data = data();
+
+    let t1 = build_page(&data, "thai-league-1", None, None, None, None, "").expect("T1 2026-27");
+    assert_eq!(t1.season_id, "2026-27");
+    assert_eq!(t1.season_label, "2026/27");
+    assert_eq!(t1.standings.rows.len(), 16);
+    assert_eq!(t1.standings.validation_status, "ok");
+    assert_eq!(t1.standings.rows[0].team_name, "Prachuap");
+    assert_eq!(t1.standings.rows[0].points, 24);
+    assert_eq!(t1.standings.rows[1].team_name, "Bangkok Utd");
+    assert_eq!(t1.standings.rows[15].team_name, "Rasisalai Utd");
+    assert_eq!(t1.standings.rows[15].points, 1);
+
+    let t1_fixtures = build_page(
+        &data,
+        "thai-league-1",
+        None,
+        Some("fixtures"),
+        None,
+        None,
+        "",
+    )
+    .expect("T1 fixtures");
+    assert!(t1_fixtures.matches.is_fixture);
+    assert_eq!(t1_fixtures.matches.unresolved_count, 0);
+    assert_eq!(t1_fixtures.matches.groups.len(), 4);
+    assert_eq!(t1_fixtures.matches.groups[0].label, "Sun 13 Dec · TBD");
+    assert_eq!(t1_fixtures.matches.groups[0].matches.len(), 4);
+    assert_eq!(t1_fixtures.matches.groups[0].matches[0].home, "Bangkok Utd");
+
+    let t2 = build_page(&data, "thai-league-2", None, None, None, None, "").expect("T2 2026-27");
+    assert_eq!(t2.season_id, "2026-27");
+    assert_eq!(t2.standings.rows.len(), 18);
+    assert_eq!(t2.standings.validation_status, "ok");
+    assert_eq!(t2.standings.rows[0].team_name, "Khonkaen Utd.");
+    assert_eq!(t2.standings.rows[0].points, 32);
+    assert_eq!(t2.standings.rows[17].team_name, "Kasetsart");
+    assert_eq!(t2.standings.rows[17].points, 6);
+
+    let t2_fixtures = build_page(
+        &data,
+        "thai-league-2",
+        None,
+        Some("fixtures"),
+        None,
+        None,
+        "",
+    )
+    .expect("T2 fixtures");
+    assert_eq!(t2_fixtures.matches.unresolved_count, 0);
+    assert_eq!(t2_fixtures.matches.groups.len(), 6);
+
+    let t2_news = build_page(&data, "thai-league-2", None, Some("news"), None, None, "")
+        .expect("T2 2026-27 news");
+    assert_eq!(t2_news.news_view.articles.len(), 0);
 }
 
 #[test]
@@ -1370,7 +1437,7 @@ fn unresolved_records_are_reported_not_presented() {
     let page = build_page(
         &data,
         "thai-league-1",
-        None,
+        Some("2025-26"),
         Some("results"),
         None,
         None,

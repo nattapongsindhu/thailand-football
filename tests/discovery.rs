@@ -16,7 +16,7 @@ fn discovery_data_is_valid_and_bounded() {
         load_json(Path::new("data/discovery/news_metadata.json")).expect("news metadata");
 
     assert_eq!(registry.teams.len(), 196);
-    assert_eq!(registry.participations.len(), 371);
+    assert_eq!(registry.participations.len(), 405);
     let university_roster = registry
         .rosters
         .iter()

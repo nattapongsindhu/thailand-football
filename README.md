@@ -64,6 +64,11 @@ The sidebar uses the official competition labels while keeping the existing comp
 - R-Cheewa Games (U19)
 - U-Champion Cup (23)
 
+### League coverage (current snapshot)
+
+- Thai League 1 2026/27: current season; mid-season standings snapshot captured 12 Dec 2026 from owner-supplied Soccerway material (16 clubs, Prachuap lead on 24 points) plus fixtures to 22 Dec 2026; kickoff times and round labels stay TBD. The complete 2025/26 season remains available as a past season.
+- Thai League 2 2026/27: current season; same 12 Dec 2026 snapshot method (18 clubs, Khonkaen Utd. lead on 32 points) plus fixtures to 26 Dec 2026. The complete 2025/26 season remains available as a past season.
+
 ### Cup coverage (current snapshot)
 
 - Thai FA Cup 2025/26: 7 rounds, 94 ties; champion Buriram United, runner-up PT Prachuap.

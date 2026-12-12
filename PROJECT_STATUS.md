@@ -73,7 +73,7 @@
   - Thai Youth League 1/2/3: 0 each age group (U18/U16/U14 honest empty states)
 - Cup results: Thai FA Cup 7 rounds / 94 ties (champion Buriram United, runner-up PT Prachuap); Thai League Cup 8 rounds / 79 ties (champion Port FC, runner-up BG Pathum United). Penalty scores and extra-time status are stored separately; awarded results are labelled.
 - Thai School Super Cup (U23): 75th Thammasat–Chulalongkorn traditional football match, 15 Feb 2025 — Thammasat University 2–1 Chulalongkorn University.
-- Youth/university cup records: Coke Cup U17 quarter-finals, semi-finals and final (champion Assumption United); 7HD Champion Cup 2026 quarter-final draw (matches 30 Nov 2026, status Upcoming); 31st Jaturamitr Samakkhi 2025 full matchdays and final (champion Debsirin School); Chang U-Champion Cup 2026 quarter-finals, semi-finals and final (champion Thailand National Sports University).
+- Youth/university cup records: Coke Cup U17 quarter-finals, semi-finals and final (champion Assumption United); 7HD Champion Cup 2026 quarter-finals, semi-finals, third-place match and final (champion Debsirin School); 31st Jaturamitr Samakkhi 2025 full matchdays and final (champion Debsirin School); Chang U-Champion Cup 2026 quarter-finals, semi-finals and final (champion Thailand National Sports University).
 - Discovery candidates: 379 in inbox
 - Discovery news metadata: 42 items
 - Source registry: 18 competitions; 10 public sources referenced, 0 failed

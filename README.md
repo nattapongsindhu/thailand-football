@@ -66,7 +66,7 @@ The sidebar uses the official competition labels while keeping the existing comp
 - Thai League Cup 2025/26: 8 rounds, 79 ties; champion Port FC, runner-up BG Pathum United.
 - National Vocational Games (U19) 2026: 8 teams and 7 knockout ties across quarter-finals, semi-finals, and final; champion Thawee SC.
 - Thai Youth FA Cup (Coke Cup U17) 2026: quarter-finals through final; champion Assumption United.
-- Thai Youth League Cup (7HD Champion Cup U18) 2026: quarter-finals (30 Nov) and semi-finals (2 Dec) recorded with scores; final Tha Kham Pittayakhom School v Debsirin School on 6 December 2026, score TBD.
+- Thai Youth League Cup (7HD Champion Cup U18) 2026: quarter-finals (30 Nov), semi-finals (2 Dec), third-place match and final (6 Dec) recorded with scores; champion Debsirin School, runner-up Tha Kham Pittayakhom School, third Wichutit School.
 - Thai Youth Champion Cup (Jaturamitr Samakkhi) 2025: full matchdays, third-place match, and final; champion Debsirin School.
 - Thai University Cup (Chang U-Champion Cup) 2026: quarter-finals through final; champion Thailand National Sports University.
 - Thai School Super Cup (U23): 75th Thammasat–Chulalongkorn match, 15 February 2025; Thammasat University 2–1 Chulalongkorn University.

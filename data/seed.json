@@ -236,6 +236,78 @@
       "retrieved_at": "2026-11-28",
       "kind": "secondary",
       "note": "Latest completed U18 result found: Rajdamnern Commercial College beat Sriracha Stronger 4-3 on penalties after 1-1."
+    },
+    {
+      "id": "kilalaos-bcfc-u12-qf",
+      "title": "Mazda Laos GB FC U12 9-0 quarter-final (Kilalaos blog)",
+      "url": "https://kilalaos.blogspot.com/2026/08/mazda-laos-gb-fc-u12-9-0-4-bangkok-city.html",
+      "retrieved_at": "2026-12-12",
+      "kind": "secondary",
+      "note": "Laos club media article (8 Aug 2026): Bangkok City Thailand Youth Cup 2026 U12 quarter-final Mazda Laos GB FC 9-0 Daruna Ratchaburi School; group-stage matches also listed."
+    },
+    {
+      "id": "kilalaos-bcfc-u12-sf",
+      "title": "Mazda Laos GB FC U12 1-0 semi-final (Kilalaos blog)",
+      "url": "https://kilalaos.blogspot.com/2026/08/mazda-laos-gb-fc-1-0-bangkok-city.html",
+      "retrieved_at": "2026-12-12",
+      "kind": "secondary",
+      "note": "Laos club media article (9 Aug 2026): Bangkok City Thailand Youth Cup 2026 U12 semi-final Mazda Laos GB FC 1-0 Somphotpattana School."
+    },
+    {
+      "id": "dailynews-bcfc-2026",
+      "title": "Bangkok City Thailand Youth Cup 2026 calendar (Daily News)",
+      "url": "https://www.dailynews.co.th/news/5993736/",
+      "retrieved_at": "2026-12-12",
+      "kind": "news",
+      "note": "Confirms the competition and its U12/U14/U16/U18 categories; U16/U18 opening-to-semi rounds 22 Aug - 20 Sep 2026, finals scheduled 28 Nov 2026; no per-match scores."
+    },
+    {
+      "id": "owner-bcfc-2026-finals",
+      "title": "Owner-supplied graphics: Bangkok City Thailand Youth Cup 2026 finals",
+      "url": null,
+      "retrieved_at": "2026-12-12",
+      "kind": "owner-reference",
+      "note": "Owner-provided tournament graphics via OpenBot chat (12 Dec 2026): U12 final Mazda Laos GB FC 3-1 Bangkok Metropolitan Sports School; U14 final Somphotpattana 4-0 Piboonprachasan; U16 champion Pathumkongka over Ratchavinit Bangkhen (no score); U18 champion Port FC over Suvarnabhumi FC (no score). Not independently verified online."
+    },
+    {
+      "id": "goalsiam-bg-cup-u19-2025",
+      "title": "AssetWise BG CUP U19 2025 opening report (Goal Thailand)",
+      "url": "https://goalsiam.com/ballthai/44542",
+      "retrieved_at": "2026-12-12",
+      "kind": "news",
+      "note": "Goal Thailand (ballthai) report announcing the AssetWise BG CUP U19 2025 tournament organised with BG Sports."
+    },
+    {
+      "id": "mainstand-bg-cup-u19-final",
+      "title": "AssetWise BG CUP U19 final: Assumption Sriracha win on penalties (Main Stand)",
+      "url": "https://mainstand.co.th/th/news/1/article/24332",
+      "retrieved_at": "2026-12-12",
+      "kind": "news",
+      "note": "Final on 15 Feb 2026 at True BG Stadium: Assumption College Sriracha 0-0 Assumption College Thonburi, 5-4 on penalties; Sriracha defend the title."
+    },
+    {
+      "id": "organizer-bg-cup-u19-knockout",
+      "title": "AssetWise BG CUP U19 2025 knockout results (organiser pages)",
+      "url": "https://www.facebook.com/assetwisebgcup/posts/122120850465136933/",
+      "retrieved_at": "2026-12-12",
+      "kind": "official",
+      "note": "Organiser announcement: champion Assumption Sriracha, quarter-final 4-2 vs Phattharabhit (10 Feb 2026, also livestreamed by BG Sports) and semi-final 4-0 vs Suankularb."
+    },
+    {
+      "id": "bgpu-bvb-carnival-2026",
+      "title": "BGPU x BVB Football Carnival 2026 (BG Sports channel)",
+      "url": "https://www.youtube.com/watch?v=-FLo8zCSvew",
+      "retrieved_at": "2026-12-12",
+      "kind": "official",
+      "note": "BG Sports official channel announcement for the BGPU x BVB Football Carnival held 16-17 May 2026; final details come from the owner-supplied graphic."
+    },
+    {
+      "id": "owner-bgpu-u15-2026",
+      "title": "Owner-supplied graphic: BGPU x BVB Football Carnival 2026 U15 final",
+      "url": null,
+      "retrieved_at": "2026-12-12",
+      "kind": "owner-reference",
+      "note": "Owner-provided final-round graphic: Assumption College Thonburi beat Matthayom Taksin Rayong School, reported 0-0 with 1-0 on penalties; penalty score not independently verified."
     }
   ],
   "nav": [
@@ -419,8 +491,32 @@
         },
         {
           "type": "competition",
+          "id": "bcfc-youth-cup-u16",
+          "label": "BCFC Youth Cup (U16)",
+          "subtitle": "(สโสมรบางกอกซิตี้ ยูธ คัพ)"
+        },
+        {
+          "type": "competition",
+          "id": "bcfc-youth-cup-u14",
+          "label": "BCFC Youth Cup (U14)",
+          "subtitle": "(สโสมรบางกอกซิตี้ ยูธ คัพ)"
+        },
+        {
+          "type": "competition",
+          "id": "bcfc-youth-cup-u12",
+          "label": "BCFC Youth Cup (U12)",
+          "subtitle": "(สโสมรบางกอกซิตี้ ยูธ คัพ)"
+        },
+        {
+          "type": "competition",
           "id": "bgpu-youth-cup-u19",
           "label": "BGPU Youth Cup (U19)",
+          "subtitle": "(สโมสรบางกอกกล๊าส ยูธ คัพ)"
+        },
+        {
+          "type": "competition",
+          "id": "bgpu-youth-cup-u15",
+          "label": "BGPU Youth Cup (U15)",
           "subtitle": "(สโมสรบางกอกกล๊าส ยูธ คัพ)"
         }
       ]
@@ -7208,9 +7304,36 @@
       "official_name": "BCFC Youth Cup (U18)",
       "aliases": ["Bangkok City Thailand Youth Cup U18"],
       "group_label": "Youth Cup",
-      "description": "Bangkok City FC youth cup; latest completed U18 final result found in the searchable sources.",
-      "source_ids": ["bcfc-youth-cup-2025"],
+      "description": "Bangkok City FC youth cup; four age categories (U18/U16/U14/U12) are listed separately. The 2026 U18 final was decided on 28 Nov 2026 with Port FC champion per owner-supplied graphics.",
+      "source_ids": ["bcfc-youth-cup-2025", "dailynews-bcfc-2026", "owner-bcfc-2026-finals"],
       "seasons": [
+        {
+          "id": "2026",
+          "label": "2026",
+          "is_current": true,
+          "verified": false,
+          "captured_at": "2026-12-12",
+          "age_group": "U18",
+          "source_ids": ["dailynews-bcfc-2026", "owner-bcfc-2026-finals"],
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "Bangkok City Thailand Youth Cup 2026 U18",
+            "sponsor": "",
+            "teams_count": null,
+            "prize": "",
+            "reward": "",
+            "rounds": [
+              {"id": "round-bcfc-youth-cup-u18-2026-final", "name": "Final", "date_label": "28 Nov 2026", "clubs": 2, "status": "done", "note": "Champion: Port FC · Runner-up: Suvarnabhumi FC.", "sort_order": 1}
+            ],
+            "ties": [
+              {"id": "tie-bcfc-youth-cup-u18-2026-final-port-suvarnabhumi", "round_id": "round-bcfc-youth-cup-u18-2026-final", "stage": "Final", "home_name": "Port FC", "away_name": "Suvarnabhumi FC", "home_goals": null, "away_goals": null, "status": "Unavailable", "note": "Final pairing and champion from owner-supplied tournament graphic; match score not found in public sources.", "sort_order": 1, "score_status": "unavailable", "winner_name": "Port FC", "winner_basis": "owner-supplied graphic"}
+            ],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        },
         {
           "id": "2024",
           "label": "2024",
@@ -7232,6 +7355,145 @@
             ],
             "ties": [
               {"id": "tie-bcfc-youth-cup-u18-2024-final-rajdamnern-sriracha", "round_id": "round-bcfc-youth-cup-u18-2024-final", "stage": "Final", "home_name": "Rajdamnern Commercial College", "away_name": "Sriracha Stronger", "home_goals": 1, "away_goals": 1, "status": "FT (pens)", "note": "Rajdamnern Commercial College won 4-3 on penalties.", "sort_order": 1, "home_penalties": 4, "away_penalties": 3, "winner_name": "Rajdamnern Commercial College", "winner_basis": "penalty shootout"}
+            ],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    },
+    {
+      "id": "bcfc-youth-cup-u16",
+      "name": "BCFC Youth Cup (U16)",
+      "short_name": "U16",
+      "section": "Youth Cup",
+      "category": "Youth",
+      "kind": "cup",
+      "age_group": "U16",
+      "sort_order": 176,
+      "active": true,
+      "official_name": "BCFC Youth Cup (U16)",
+      "aliases": ["Bangkok City Thailand Youth Cup U16"],
+      "group_label": "Youth Cup",
+      "description": "Bangkok City FC youth cup U16 category; the 2026 final was decided on 28 Nov 2026 with Pathumkongka School champion per owner-supplied graphics.",
+      "source_ids": ["dailynews-bcfc-2026", "owner-bcfc-2026-finals"],
+      "seasons": [
+        {
+          "id": "2026",
+          "label": "2026",
+          "is_current": true,
+          "verified": false,
+          "captured_at": "2026-12-12",
+          "age_group": "U16",
+          "source_ids": ["dailynews-bcfc-2026", "owner-bcfc-2026-finals"],
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "Bangkok City Thailand Youth Cup 2026 U16",
+            "sponsor": "",
+            "teams_count": null,
+            "prize": "",
+            "reward": "",
+            "rounds": [
+              {"id": "round-bcfc-youth-cup-u16-2026-final", "name": "Final", "date_label": "28 Nov 2026", "clubs": 2, "status": "done", "note": "Champion: Pathumkongka School · Runner-up: Ratchavinit Bangkhen School.", "sort_order": 1}
+            ],
+            "ties": [
+              {"id": "tie-bcfc-youth-cup-u16-2026-final-pathumkongka-ratchavinit", "round_id": "round-bcfc-youth-cup-u16-2026-final", "stage": "Final", "home_name": "Pathumkongka School", "away_name": "Ratchavinit Bangkhen School", "home_goals": null, "away_goals": null, "status": "Unavailable", "note": "Final pairing and champion from owner-supplied tournament graphic; match score not shown in the graphic.", "sort_order": 1, "score_status": "unavailable", "winner_name": "Pathumkongka School", "winner_basis": "owner-supplied graphic"}
+            ],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    },
+    {
+      "id": "bcfc-youth-cup-u14",
+      "name": "BCFC Youth Cup (U14)",
+      "short_name": "U14",
+      "section": "Youth Cup",
+      "category": "Youth",
+      "kind": "cup",
+      "age_group": "U14",
+      "sort_order": 177,
+      "active": true,
+      "official_name": "BCFC Youth Cup (U14)",
+      "aliases": ["Bangkok City Thailand Youth Cup U14"],
+      "group_label": "Youth Cup",
+      "description": "Bangkok City FC youth cup U14 category; Somphotpattana School won the 28 Nov 2026 final per owner-supplied graphics.",
+      "source_ids": ["dailynews-bcfc-2026", "owner-bcfc-2026-finals"],
+      "seasons": [
+        {
+          "id": "2026",
+          "label": "2026",
+          "is_current": true,
+          "verified": false,
+          "captured_at": "2026-12-12",
+          "age_group": "U14",
+          "source_ids": ["dailynews-bcfc-2026", "owner-bcfc-2026-finals"],
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "Bangkok City Thailand Youth Cup 2026 U14",
+            "sponsor": "",
+            "teams_count": null,
+            "prize": "",
+            "reward": "",
+            "rounds": [
+              {"id": "round-bcfc-youth-cup-u14-2026-final", "name": "Final", "date_label": "28 Nov 2026", "clubs": 2, "status": "done", "note": "Champion: Somphotpattana School · Runner-up: Piboonprachasan School.", "sort_order": 1}
+            ],
+            "ties": [
+              {"id": "tie-bcfc-youth-cup-u14-2026-final-somphotpattana-piboonprachasan", "round_id": "round-bcfc-youth-cup-u14-2026-final", "stage": "Final", "home_name": "Somphotpattana School", "away_name": "Piboonprachasan School", "home_goals": 4, "away_goals": 0, "status": "FT", "note": "Score from owner-supplied tournament graphic; not independently verified online.", "sort_order": 1, "winner_name": "Somphotpattana School", "winner_basis": "owner-supplied graphic"}
+            ],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    },
+    {
+      "id": "bcfc-youth-cup-u12",
+      "name": "BCFC Youth Cup (U12)",
+      "short_name": "U12",
+      "section": "Youth Cup",
+      "category": "Youth",
+      "kind": "cup",
+      "age_group": "U12",
+      "sort_order": 178,
+      "active": true,
+      "official_name": "BCFC Youth Cup (U12)",
+      "aliases": ["Bangkok City Thailand Youth Cup U12"],
+      "group_label": "Youth Cup",
+      "description": "Bangkok City FC youth cup U12 category; Mazda Laos GB FC's knockout path is recorded with a reported final win on 28 Nov 2026.",
+      "source_ids": ["dailynews-bcfc-2026", "kilalaos-bcfc-u12-qf", "kilalaos-bcfc-u12-sf", "owner-bcfc-2026-finals"],
+      "seasons": [
+        {
+          "id": "2026",
+          "label": "2026",
+          "is_current": true,
+          "verified": false,
+          "captured_at": "2026-12-12",
+          "age_group": "U12",
+          "source_ids": ["dailynews-bcfc-2026", "kilalaos-bcfc-u12-qf", "kilalaos-bcfc-u12-sf", "owner-bcfc-2026-finals"],
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "Bangkok City Thailand Youth Cup 2026 U12",
+            "sponsor": "",
+            "teams_count": null,
+            "prize": "",
+            "reward": "",
+            "rounds": [
+              {"id": "round-bcfc-youth-cup-u12-2026-quarter-finals", "name": "Quarter-finals", "date_label": "Aug 2026", "clubs": 8, "status": "done", "note": "Only Mazda Laos GB FC's match is recorded; other results not found.", "sort_order": 1},
+              {"id": "round-bcfc-youth-cup-u12-2026-semi-finals", "name": "Semi-finals", "date_label": "Aug 2026", "clubs": 4, "status": "done", "note": "Only Mazda Laos GB FC's match is recorded; other results not found.", "sort_order": 2},
+              {"id": "round-bcfc-youth-cup-u12-2026-final", "name": "Final", "date_label": "28 Nov 2026", "clubs": 2, "status": "done", "note": "Champion: Mazda Laos GB FC · Runner-up: Bangkok Metropolitan Sports School.", "sort_order": 3}
+            ],
+            "ties": [
+              {"id": "tie-bcfc-youth-cup-u12-2026-quarter-final-mazda-daruna", "round_id": "round-bcfc-youth-cup-u12-2026-quarter-finals", "stage": "Quarter-finals", "home_name": "Mazda Laos GB FC", "away_name": "Daruna Ratchaburi School", "home_goals": 9, "away_goals": 0, "status": "FT", "note": "Reported by Kilalaos (Laos club media, article dated 8 Aug 2026).", "sort_order": 1, "winner_name": "Mazda Laos GB FC", "winner_basis": "full time"},
+              {"id": "tie-bcfc-youth-cup-u12-2026-semi-final-mazda-somphotpattana", "round_id": "round-bcfc-youth-cup-u12-2026-semi-finals", "stage": "Semi-finals", "home_name": "Mazda Laos GB FC", "away_name": "Somphotpattana School", "home_goals": 1, "away_goals": 0, "status": "FT", "note": "Reported by Kilalaos (Laos club media, article dated 9 Aug 2026).", "sort_order": 1, "winner_name": "Mazda Laos GB FC", "winner_basis": "full time"},
+              {"id": "tie-bcfc-youth-cup-u12-2026-final-mazda-bangkok-sports", "round_id": "round-bcfc-youth-cup-u12-2026-final", "stage": "Final", "home_name": "Mazda Laos GB FC", "away_name": "Bangkok Metropolitan Sports School", "home_goals": 3, "away_goals": 1, "status": "FT", "note": "Score from owner-supplied tournament graphic; not independently verified online.", "sort_order": 1, "winner_name": "Mazda Laos GB FC", "winner_basis": "owner-supplied graphic"}
             ],
             "past_editions": []
           },
@@ -7343,17 +7605,17 @@
       "official_name": "BGPU Youth Cup (U19)",
       "aliases": ["ASSETWISE x BGPU Youth Cup"],
       "group_label": "Youth Cup",
-      "description": "The requested display is U19; the latest searchable public edition found is reported as U18 in 2025.",
-      "source_ids": ["bgpu-youth-2025"],
+      "description": "Bangkok Glass youth cup; the ASSETWISE x BGPU / AssetWise BG CUP 2025 edition was played as an U19 tournament and concluded on 15 Feb 2026.",
+      "source_ids": ["bgpu-youth-2025", "goalsiam-bg-cup-u19-2025", "mainstand-bg-cup-u19-final", "organizer-bg-cup-u19-knockout"],
       "seasons": [
         {
           "id": "2025",
           "label": "2025",
-          "is_current": false,
+          "is_current": true,
           "verified": false,
-          "captured_at": "2026-11-28",
+          "captured_at": "2026-12-12",
           "age_group": "U19",
-          "source_ids": ["bgpu-youth-2025"],
+          "source_ids": ["bgpu-youth-2025", "mainstand-bg-cup-u19-final", "organizer-bg-cup-u19-knockout"],
           "groups": [],
           "matches": [],
           "cup": {
@@ -7363,9 +7625,60 @@
             "prize": "",
             "reward": "",
             "rounds": [
-              {"id": "round-bgpu-youth-cup-u19-2025-final", "name": "Final", "date_label": "2025", "clubs": 2, "status": "unavailable", "note": "Latest public source reports the 2025 edition as U18; final result was not added without a reliable source.", "sort_order": 1}
+              {"id": "round-bgpu-youth-cup-u19-2025-quarter-finals", "name": "Quarter-finals", "date_label": "10 Feb 2026", "clubs": 8, "status": "done", "note": "Only Assumption College Sriracha's match is recorded; other results not found.", "sort_order": 1},
+              {"id": "round-bgpu-youth-cup-u19-2025-semi-finals", "name": "Semi-finals", "date_label": "Feb 2026", "clubs": 4, "status": "done", "note": "Only Assumption College Sriracha's match is recorded; other results not found.", "sort_order": 2},
+              {"id": "round-bgpu-youth-cup-u19-2025-final", "name": "Final", "date_label": "15 Feb 2026", "clubs": 2, "status": "done", "note": "Champion: Assumption College Sriracha · Runner-up: Assumption College Thonburi, at True BG Stadium.", "sort_order": 3}
             ],
-            "ties": [],
+            "ties": [
+              {"id": "tie-bgpu-youth-cup-u19-2025-quarter-final-sriracha-phattharabhit", "round_id": "round-bgpu-youth-cup-u19-2025-quarter-finals", "stage": "Quarter-finals", "home_name": "Assumption College Sriracha", "away_name": "Phattharabhit School", "home_goals": 4, "away_goals": 2, "status": "FT", "note": "Organiser announcement; played 10 Feb 2026.", "sort_order": 1, "winner_name": "Assumption College Sriracha", "winner_basis": "full time"},
+              {"id": "tie-bgpu-youth-cup-u19-2025-semi-final-sriracha-suankularb", "round_id": "round-bgpu-youth-cup-u19-2025-semi-finals", "stage": "Semi-finals", "home_name": "Assumption College Sriracha", "away_name": "Suankularb Wittayalai School", "home_goals": 4, "away_goals": 0, "status": "FT", "note": "Organiser announcement; exact date not confirmed.", "sort_order": 1, "winner_name": "Assumption College Sriracha", "winner_basis": "full time"},
+              {"id": "tie-bgpu-youth-cup-u19-2025-final-thonburi-sriracha", "round_id": "round-bgpu-youth-cup-u19-2025-final", "stage": "Final", "home_name": "Assumption College Thonburi", "away_name": "Assumption College Sriracha", "home_goals": 0, "away_goals": 0, "status": "FT (pens)", "note": "Assumption College Sriracha won 5-4 on penalties at True BG Stadium.", "sort_order": 1, "home_penalties": 4, "away_penalties": 5, "winner_name": "Assumption College Sriracha", "winner_basis": "penalty shootout"}
+            ],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    },
+    {
+      "id": "bgpu-youth-cup-u15",
+      "name": "BGPU Youth Cup (U15)",
+      "short_name": "U15",
+      "section": "Youth Cup",
+      "category": "Youth",
+      "kind": "cup",
+      "age_group": "U15",
+      "sort_order": 191,
+      "active": true,
+      "official_name": "BGPU Youth Cup (U15)",
+      "aliases": ["BGPU x BVB Football Carnival U15"],
+      "group_label": "Youth Cup",
+      "description": "Bangkok Glass youth cup U15 category; the 2026 record found is the BGPU x BVB Football Carnival held 16-17 May 2026.",
+      "source_ids": ["bgpu-bvb-carnival-2026", "owner-bgpu-u15-2026"],
+      "seasons": [
+        {
+          "id": "2026",
+          "label": "2026",
+          "is_current": true,
+          "verified": false,
+          "captured_at": "2026-12-12",
+          "age_group": "U15",
+          "source_ids": ["bgpu-bvb-carnival-2026", "owner-bgpu-u15-2026"],
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "BGPU x BVB Football Carnival 2026 U15",
+            "sponsor": "BGPU x BVB",
+            "teams_count": null,
+            "prize": "",
+            "reward": "",
+            "rounds": [
+              {"id": "round-bgpu-youth-cup-u15-2026-final", "name": "Final", "date_label": "16-17 May 2026", "clubs": 2, "status": "done", "note": "Champion: Assumption College Thonburi · Runner-up: Matthayom Taksin Rayong School.", "sort_order": 1}
+            ],
+            "ties": [
+              {"id": "tie-bgpu-youth-cup-u15-2026-final-thonburi-taksin", "round_id": "round-bgpu-youth-cup-u15-2026-final", "stage": "Final", "home_name": "Assumption College Thonburi", "away_name": "Matthayom Taksin Rayong School", "home_goals": null, "away_goals": null, "status": "Unavailable", "note": "Owner-supplied graphic reports a 0-0 draw decided 1-0 on penalties; not independently verified, so the score is left unavailable.", "sort_order": 1, "score_status": "unavailable", "winner_name": "Assumption College Thonburi", "winner_basis": "owner-supplied graphic"}
+            ],
             "past_editions": []
           },
           "scorers": [],

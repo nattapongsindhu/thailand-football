@@ -12,7 +12,7 @@ fn data() -> AppData {
 #[test]
 fn seed_contains_expected_active_competitions() {
     let data = data();
-    assert_eq!(data.active_competitions().count(), 26);
+    assert_eq!(data.active_competitions().count(), 30);
     assert_eq!(
         data.search_index.len(),
         data.team_registry.participations.len()
@@ -1213,6 +1213,154 @@ fn college_cup_bracket_is_corrected() {
             .ties
             .iter()
             .all(|tie| !tie.home.contains("Yasothon") && !tie.away.contains("Yasothon"))
+    );
+}
+
+#[test]
+fn bcfc_and_bgpu_youth_cups_have_2026_knockout_records() {
+    let data = data();
+
+    let bcfc_u12 = build_page(
+        &data,
+        "bcfc-youth-cup-u12",
+        None,
+        Some("rounds"),
+        None,
+        None,
+        "",
+    )
+    .expect("BCFC U12");
+    assert_eq!(bcfc_u12.cup_view.rounds.len(), 3);
+    let u12_final = &bcfc_u12.cup_view.rounds[0];
+    assert_eq!(u12_final.name, "Final");
+    assert_eq!(u12_final.status, "done");
+    assert_eq!(u12_final.ties[0].home, "Mazda Laos GB FC");
+    assert_eq!(u12_final.ties[0].score, "3 - 1");
+    assert!(u12_final.note.contains("Champion: Mazda Laos GB FC"));
+    assert!(bcfc_u12.cup_view.rounds.iter().any(|round| {
+        round.name == "Quarter-finals"
+            && round
+                .ties
+                .iter()
+                .any(|tie| tie.home == "Mazda Laos GB FC" && tie.score == "9 - 0")
+    }));
+    assert!(bcfc_u12.cup_view.rounds.iter().any(|round| {
+        round.name == "Semi-finals"
+            && round
+                .ties
+                .iter()
+                .any(|tie| tie.home == "Mazda Laos GB FC" && tie.score == "1 - 0")
+    }));
+
+    let bcfc_u14 = build_page(
+        &data,
+        "bcfc-youth-cup-u14",
+        None,
+        Some("rounds"),
+        None,
+        None,
+        "",
+    )
+    .expect("BCFC U14");
+    assert_eq!(bcfc_u14.cup_view.rounds.len(), 1);
+    assert_eq!(bcfc_u14.cup_view.rounds[0].name, "Final");
+    assert_eq!(bcfc_u14.cup_view.rounds[0].ties[0].score, "4 - 0");
+    assert!(
+        bcfc_u14.cup_view.rounds[0].ties[0]
+            .winner
+            .contains("Somphotpattana School")
+    );
+
+    let bcfc_u16 = build_page(
+        &data,
+        "bcfc-youth-cup-u16",
+        None,
+        Some("rounds"),
+        None,
+        None,
+        "",
+    )
+    .expect("BCFC U16");
+    assert_eq!(bcfc_u16.cup_view.rounds.len(), 1);
+    assert_eq!(
+        bcfc_u16.cup_view.rounds[0].ties[0].score,
+        "Score unavailable"
+    );
+    assert!(
+        bcfc_u16.cup_view.rounds[0].ties[0]
+            .winner
+            .contains("Pathumkongka School")
+    );
+
+    let bcfc_u18 = build_page(
+        &data,
+        "bcfc-youth-cup-u18",
+        None,
+        Some("rounds"),
+        None,
+        None,
+        "",
+    )
+    .expect("BCFC U18");
+    assert!(bcfc_u18.cup_view.name.contains("2026 U18"));
+    assert_eq!(bcfc_u18.cup_view.rounds.len(), 1);
+    assert_eq!(
+        bcfc_u18.cup_view.rounds[0].ties[0].score,
+        "Score unavailable"
+    );
+    assert!(
+        bcfc_u18.cup_view.rounds[0].ties[0]
+            .winner
+            .contains("Port FC")
+    );
+
+    let bgpu_u19 = build_page(
+        &data,
+        "bgpu-youth-cup-u19",
+        None,
+        Some("rounds"),
+        None,
+        None,
+        "",
+    )
+    .expect("BGPU U19");
+    assert_eq!(bgpu_u19.cup_view.rounds.len(), 3);
+    let bgpu_final = &bgpu_u19.cup_view.rounds[0];
+    assert_eq!(bgpu_final.name, "Final");
+    assert_eq!(bgpu_final.ties[0].score, "0 - 0");
+    assert_eq!(bgpu_final.ties[0].penalties, "Penalties: 4 - 5");
+    assert!(
+        bgpu_final.ties[0]
+            .winner
+            .contains("Assumption College Sriracha (penalty shootout)")
+    );
+    assert!(bgpu_u19.cup_view.rounds.iter().any(|round| {
+        round.name == "Quarter-finals"
+            && round
+                .ties
+                .iter()
+                .any(|tie| tie.home == "Assumption College Sriracha" && tie.score == "4 - 2")
+    }));
+
+    let bgpu_u15 = build_page(
+        &data,
+        "bgpu-youth-cup-u15",
+        None,
+        Some("rounds"),
+        None,
+        None,
+        "",
+    )
+    .expect("BGPU U15");
+    assert_eq!(bgpu_u15.cup_view.rounds.len(), 1);
+    assert_eq!(
+        bgpu_u15.cup_view.rounds[0].ties[0].score,
+        "Score unavailable"
+    );
+    assert!(
+        bgpu_u15.cup_view.rounds[0].ties[0]
+            .winner
+            .contains("Assumption College Thonburi")
     );
 }
 

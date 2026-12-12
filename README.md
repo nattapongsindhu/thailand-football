@@ -51,7 +51,11 @@ The sidebar uses the official competition labels while keeping the existing comp
 - Coke Cup (U17)
 - 7HD Champion Cup (U18) — Thai label: ฟุตบอลนักเรียน แชมป์กีฬา 7HD
 - BCFC Youth Cup (U18)
+- BCFC Youth Cup (U16)
+- BCFC Youth Cup (U14)
+- BCFC Youth Cup (U12)
 - BGPU Youth Cup (U19)
+- BGPU Youth Cup (U15)
 
 ### College Cup
 
@@ -67,6 +71,8 @@ The sidebar uses the official competition labels while keeping the existing comp
 - National Vocational Games (U19) 2026: 8 teams and 7 knockout ties across quarter-finals, semi-finals, and final; champion Thawee SC.
 - Thai Youth FA Cup (Coke Cup U17) 2026: quarter-finals through final; champion Assumption United.
 - Thai Youth League Cup (7HD Champion Cup U18) 2026: quarter-finals (30 Nov), semi-finals (2 Dec), third-place match and final (6 Dec) recorded with scores; champion Debsirin School, runner-up Tha Kham Pittayakhom School, third Wichutit School.
+- Bangkok City Thailand Youth Cup (BCFC) 2026: U18, U16, U14 and U12 categories; the U12 knockout path (quarter-final 9-0, semi-final 1-0, final 3-1) and the U14 final (4-0) are recorded; U16 and U18 champions stored with scores left unavailable. Owner-screenshot-only finals data is labelled as not independently verified.
+- BGPU Youth Cup: AssetWise BG CUP U19 2025 recorded across quarter-finals, semi-finals and final (champion Assumption College Sriracha, 5-4 on penalties after 0-0 vs Assumption College Thonburi, 15 Feb 2026); BGPU x BVB Football Carnival U15 2026 with champion Assumption College Thonburi (score unavailable).
 - Thai Youth Champion Cup (Jaturamitr Samakkhi) 2025: full matchdays, third-place match, and final; champion Debsirin School.
 - Thai University Cup (Chang U-Champion Cup) 2026: quarter-finals through final; champion Thailand National Sports University.
 - Thai School Super Cup (U23): 75th Thammasat–Chulalongkorn match, 15 February 2025; Thammasat University 2–1 Chulalongkorn University.

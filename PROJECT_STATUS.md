@@ -74,6 +74,7 @@
 - Cup results: Thai FA Cup 7 rounds / 94 ties (champion Buriram United, runner-up PT Prachuap); Thai League Cup 8 rounds / 79 ties (champion Port FC, runner-up BG Pathum United). Penalty scores and extra-time status are stored separately; awarded results are labelled.
 - Thai School Super Cup (U23): 75th Thammasat–Chulalongkorn traditional football match, 15 Feb 2025 — Thammasat University 2–1 Chulalongkorn University.
 - Youth/university cup records: Coke Cup U17 quarter-finals, semi-finals and final (champion Assumption United); 7HD Champion Cup 2026 quarter-finals, semi-finals, third-place match and final (champion Debsirin School); 31st Jaturamitr Samakkhi 2025 full matchdays and final (champion Debsirin School); Chang U-Champion Cup 2026 quarter-finals, semi-finals and final (champion Thailand National Sports University).
+- BCFC/BGPU youth cup records: Bangkok City Thailand Youth Cup 2026 split into U18/U16/U14/U12 competitions (U12 knockout path and U14 final recorded; U16/U18 champion only, scores unavailable); BGPU Youth Cup 2025 U19 knockout results (champion Assumption College Sriracha on penalties) and U15 2026 BGPU x BVB Carnival champion (score unavailable).
 - Discovery candidates: 379 in inbox
 - Discovery news metadata: 42 items
 - Source registry: 18 competitions; 10 public sources referenced, 0 failed
@@ -93,6 +94,7 @@
 - School and youth lists are curated from public secondary reporting, not official federation/DPE confirmation.
 - Type A U14 uses the latest complete 2024/2567 list; the 2025/2568 and 2026/2569 full lists were not published in accessible text.
 - The 2026 Jaturamitr Samakkhi football edition was not held; the four schools are labelled as the 31st (2025) edition.
+- BCFC 2026 final-round facts and the BGPU U15 2026 final are owner-screenshot-derived; they are stored as `owner-reference` / `owner-supplied graphic`, not treated as independently verified, and unknown scores remain unavailable.
 - The University Cup list is partial (11 confirmed knockout participants); the full 16-team field was not published as text. Quarter-final scores for three ties were not published, but the advancing teams were confirmed.
 - The College Cup list is partial: the corrected 2026 bracket has eight quarter-finalists across three rounds. Two quarter-final scores are unavailable and their winners are inferred from the semi-final lineup; Chonburi's 5–4 semi-final shootout win is stored separately from the 1–1 score. The Thawee SC report's Yasothon final claim is rejected in favour of the owner-supplied result image (Chonburi 0–2 Thawee SC).
 - Honest empty states remain for School League General (all ages), Type B U14, and all nine Youth League parent/age combinations because no complete 2026 public list was located. The exact search terms and reasons are recorded in the research log.

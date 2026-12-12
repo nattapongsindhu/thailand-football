@@ -500,40 +500,50 @@
           "subtitle": "(ฟุตบอลนักเรียน แชมป์กีฬา 7HD)"
         },
         {
-          "type": "competition",
-          "id": "bcfc-youth-cup-u18",
-          "label": "BCFC Youth Cup (U18)",
-          "subtitle": "(สโสมรบางกอกซิตี้ ยูธ คัพ)"
+          "type": "group",
+          "label": "BCFC Youth Cup",
+          "subtitle": "(สโสมรบางกอกซิตี้ ยูธ คัพ)",
+          "default_open": true,
+          "children": [
+            {
+              "type": "competition",
+              "id": "bcfc-youth-cup-u18",
+              "label": "U18"
+            },
+            {
+              "type": "competition",
+              "id": "bcfc-youth-cup-u16",
+              "label": "U16"
+            },
+            {
+              "type": "competition",
+              "id": "bcfc-youth-cup-u14",
+              "label": "U14"
+            },
+            {
+              "type": "competition",
+              "id": "bcfc-youth-cup-u12",
+              "label": "U12"
+            }
+          ]
         },
         {
-          "type": "competition",
-          "id": "bcfc-youth-cup-u16",
-          "label": "BCFC Youth Cup (U16)",
-          "subtitle": "(สโสมรบางกอกซิตี้ ยูธ คัพ)"
-        },
-        {
-          "type": "competition",
-          "id": "bcfc-youth-cup-u14",
-          "label": "BCFC Youth Cup (U14)",
-          "subtitle": "(สโสมรบางกอกซิตี้ ยูธ คัพ)"
-        },
-        {
-          "type": "competition",
-          "id": "bcfc-youth-cup-u12",
-          "label": "BCFC Youth Cup (U12)",
-          "subtitle": "(สโสมรบางกอกซิตี้ ยูธ คัพ)"
-        },
-        {
-          "type": "competition",
-          "id": "bgpu-youth-cup-u19",
-          "label": "BGPU Youth Cup (U19)",
-          "subtitle": "(สโมสรบางกอกกล๊าส ยูธ คัพ)"
-        },
-        {
-          "type": "competition",
-          "id": "bgpu-youth-cup-u15",
-          "label": "BGPU Youth Cup (U15)",
-          "subtitle": "(สโมสรบางกอกกล๊าส ยูธ คัพ)"
+          "type": "group",
+          "label": "BGPU Youth Cup",
+          "subtitle": "(สโมสรบางกอกกล๊าส ยูธ คัพ)",
+          "default_open": true,
+          "children": [
+            {
+              "type": "competition",
+              "id": "bgpu-youth-cup-u19",
+              "label": "U19"
+            },
+            {
+              "type": "competition",
+              "id": "bgpu-youth-cup-u15",
+              "label": "U15"
+            }
+          ]
         }
       ]
     },

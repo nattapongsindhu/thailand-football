@@ -947,6 +947,97 @@ fn youth_league_parents_own_three_age_groups() {
 }
 
 #[test]
+fn bcfc_and_bgpu_youth_cups_are_expandable_nav_groups() {
+    let data = data();
+    let nav = build_nav(&data, None, None);
+    let section = nav
+        .sections
+        .iter()
+        .find(|section| section.title == "Youth Cup")
+        .expect("youth cup nav section");
+    let groups = section
+        .items
+        .iter()
+        .filter(|item| item.is_group)
+        .collect::<Vec<_>>();
+    assert_eq!(
+        groups.len(),
+        2,
+        "BCFC and BGPU are the only Youth Cup groups"
+    );
+    assert_eq!(groups[0].label, "BCFC Youth Cup");
+    assert_eq!(groups[0].subtitle, "(สโสมรบางกอกซิตี้ ยูธ คัพ)");
+    assert!(groups[0].open, "BCFC group starts expanded");
+    assert!(!groups[0].active, "expanded does not mean the current page");
+    assert_eq!(
+        groups[0]
+            .children
+            .iter()
+            .map(|child| child.label.as_str())
+            .collect::<Vec<_>>(),
+        ["U18", "U16", "U14", "U12"]
+    );
+    assert_eq!(
+        groups[0]
+            .children
+            .iter()
+            .map(|child| child.href.as_str())
+            .collect::<Vec<_>>(),
+        [
+            "/competitions/bcfc-youth-cup-u18",
+            "/competitions/bcfc-youth-cup-u16",
+            "/competitions/bcfc-youth-cup-u14",
+            "/competitions/bcfc-youth-cup-u12",
+        ]
+    );
+    assert_eq!(groups[1].label, "BGPU Youth Cup");
+    assert_eq!(groups[1].subtitle, "(สโมสรบางกอกกล๊าส ยูธ คัพ)");
+    assert!(groups[1].open, "BGPU group starts expanded");
+    assert_eq!(
+        groups[1]
+            .children
+            .iter()
+            .map(|child| child.label.as_str())
+            .collect::<Vec<_>>(),
+        ["U19", "U15"]
+    );
+
+    let active_nav = build_nav(&data, Some("bcfc-youth-cup-u16"), None);
+    let active_group = active_nav
+        .sections
+        .iter()
+        .find(|section| section.title == "Youth Cup")
+        .and_then(|section| section.items.iter().find(|item| item.is_group))
+        .expect("BCFC nav group");
+    assert!(active_group.active);
+    let active_labels = active_group
+        .children
+        .iter()
+        .filter(|child| child.active)
+        .map(|child| child.label.as_str())
+        .collect::<Vec<_>>();
+    assert_eq!(active_labels, ["U16"]);
+    let other_group = active_nav
+        .sections
+        .iter()
+        .find(|section| section.title == "Youth Cup")
+        .and_then(|section| section.items.iter().filter(|item| item.is_group).nth(1))
+        .expect("BGPU nav group");
+    assert!(!other_group.active, "BCFC page must not highlight BGPU");
+
+    for id in [
+        "bcfc-youth-cup-u18",
+        "bcfc-youth-cup-u16",
+        "bcfc-youth-cup-u14",
+        "bcfc-youth-cup-u12",
+        "bgpu-youth-cup-u19",
+        "bgpu-youth-cup-u15",
+    ] {
+        build_page(&data, id, None, Some("rounds"), None, None, "").expect(id);
+    }
+}
+
+#[test]
 fn team_registry_populates_team_first_views() {
     let data = data();
     let t1 =

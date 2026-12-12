@@ -377,7 +377,8 @@ pub fn build_nav(data: &AppData, active_id: Option<&str>, active_season: Option<
         for item in &section.items {
             if item.kind == "group" {
                 let mut children = Vec::new();
-                let mut open = false;
+                let mut open = item.default_open;
+                let mut group_active = false;
                 for child in &item.children {
                     if child.id.is_none() {
                         if let Some(label) = &child.label {
@@ -397,13 +398,14 @@ pub fn build_nav(data: &AppData, active_id: Option<&str>, active_season: Option<
                         && let Some(comp) = data.competition(id)
                     {
                         let is_season_item = child.kind == "season" && child.season.is_some();
-                        let active = if is_season_item {
+                        let child_active = if is_season_item {
                             active_id == Some(comp.id.as_str())
                                 && active_season == child.season.as_deref()
                         } else {
                             active_id == Some(comp.id.as_str())
                         };
-                        open |= active;
+                        open |= child_active;
+                        group_active |= child_active;
                         let label = child
                             .label
                             .clone()
@@ -420,7 +422,7 @@ pub fn build_nav(data: &AppData, active_id: Option<&str>, active_season: Option<
                             label,
                             subtitle: child.subtitle.clone().unwrap_or_default(),
                             href,
-                            active,
+                            active: child_active,
                             open: false,
                             is_group: false,
                             children: Vec::new(),
@@ -434,7 +436,7 @@ pub fn build_nav(data: &AppData, active_id: Option<&str>, active_season: Option<
                         .unwrap_or_else(|| "Competition group".to_string()),
                     subtitle: item.subtitle.clone().unwrap_or_default(),
                     href: String::new(),
-                    active: open,
+                    active: group_active,
                     open,
                     is_group: true,
                     children,

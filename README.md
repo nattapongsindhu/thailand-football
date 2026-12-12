@@ -50,12 +50,14 @@ The sidebar uses the official competition labels while keeping the existing comp
 - Chang Junior Cup (U13)
 - Coke Cup (U17)
 - 7HD Champion Cup (U18) — Thai label: ฟุตบอลนักเรียน แชมป์กีฬา 7HD
-- BCFC Youth Cup (U18)
-- BCFC Youth Cup (U16)
-- BCFC Youth Cup (U14)
-- BCFC Youth Cup (U12)
-- BGPU Youth Cup (U19)
-- BGPU Youth Cup (U15)
+- BCFC Youth Cup (expandable group)
+  - U18
+  - U16
+  - U14
+  - U12
+- BGPU Youth Cup (expandable group)
+  - U19
+  - U15
 
 ### College Cup
 

@@ -51,6 +51,8 @@ pub struct NavItem {
     #[serde(default)]
     pub season: Option<String>,
     #[serde(default)]
+    pub default_open: bool,
+    #[serde(default)]
     pub children: Vec<NavItem>,
 }
 
